@@ -5,6 +5,6 @@ I will be keeping downloadable versions on the download page for convenience
 I will leave plenty of old version there at least until disk space becomes a issue
 
 From what I can tell github does not allow me to have empty folders on the code page so if you download it there you will need to create some folders
-./scans
-./config/
+./scans  
+./config  
 ./config/parallel
