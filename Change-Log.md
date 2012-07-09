@@ -2,3 +2,10 @@ When I release new versions I will put there release notes here.
 Currently all release notes are in a thread at [ubuntuforums.org](http://ubuntuforums.org/showthread.php?p=11752538#post11752538)
 You are welcome to look through them
 There is also some useful info on the 1st post such as enabling simple scan across your network.
+
+PHP Scanner Server 1.2-9 (upcoming release)
+* Typo fixes in README (Along with a couple minor update)
+* Updated Scanner Access Enabler from 1.2 to 1.4 (**This will not update your installed version**)
+* When no scanner is found it will check if www-data is in the lp group and tell you to read the release notes if it is not
+* Added tip in debug console for commands with suppressed output (sudo -u www-data [command])
+* Less work for me next time the Scanner Access Enabler gets a update
