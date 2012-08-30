@@ -12,3 +12,4 @@ PHP Scanner Server 1.2-9 (upcoming release)
 * Fixed escape sequence issues in debug console (found issues with backslashes)
 * Added random [fortunes](http://i.imgur.com/sZSGz.png) to the debug console (can be disabled at the top of index.php)
 * Languages for tesseract are now auto-detected
+* Debug messages (the Print_Message function in index.php) now works when inserted before the header.php
