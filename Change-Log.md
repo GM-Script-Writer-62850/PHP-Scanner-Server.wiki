@@ -9,3 +9,5 @@ PHP Scanner Server 1.2-9 (upcoming release)
 * When no scanner is found it will check if www-data is in the lp group and tell you to read the release notes if it is not
 * Added tip in debug console for commands with suppressed output (sudo -u www-data [command])
 * Less work for me next time the Scanner Access Enabler gets a update
+* Fixed escape sequence issues in debug console (found issues with backslashes)
+* Added random [fortunes](http://i.imgur.com/sZSGz.png) to the debug console (can be disabled at the top of index.php)
