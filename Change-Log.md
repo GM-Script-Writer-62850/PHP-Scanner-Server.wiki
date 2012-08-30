@@ -13,3 +13,7 @@ PHP Scanner Server 1.2-9 (upcoming release)
 * Added random [fortunes](http://i.imgur.com/sZSGz.png) to the debug console (can be disabled at the top of index.php)
 * Languages for tesseract are now auto-detected
 * Debug messages (the Print_Message function in index.php) now works when inserted before the header.php
+* Changes to dependencies
++ extra languages in tesseract are now optional
++ added fortune and cosway (optional)
++ noted additional dependencies (basic system ones that are likely in all minimalist linux installs)
