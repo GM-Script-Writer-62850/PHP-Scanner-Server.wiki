@@ -12,4 +12,4 @@ From what I can tell github does not allow me to have empty folders on the code 
 You can download released versions on the [downloads](https://github.com/GM-Script-Writer-62850/PHP-Scanner-Server/downloads) page.
 
 Older versions are [here](http://ubuntuforums.org/showthread.php?t=1519201) it
-also included instruction to use simple-scan across your network.
+also includes instruction to use simple-scan across your network.
