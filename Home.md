@@ -9,4 +9,7 @@ From what I can tell github does not allow me to have empty folders on the code 
 ./config  
 ./config/parallel
 
-You can download released versions on the [download](pagehttps://github.com/GM-Script-Writer-62850/PHP-Scanner-Server/downloads)
+You can download released versions on the [downloads](https://github.com/GM-Script-Writer-62850/PHP-Scanner-Server/downloads) page.
+
+Older version are [here](http://ubuntuforums.org/showthread.php?t=1519201)
+also included instruction to use simple-scan across your network
