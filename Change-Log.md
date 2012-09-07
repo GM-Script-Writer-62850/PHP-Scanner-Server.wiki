@@ -6,6 +6,7 @@ There is also some useful info on the 1st post such as enabling simple scan acro
 PHP Scanner Server 1.2-10 (Up coming release)
 * Fix file name (PHP-Server-Scanner-[version].tar.bz2 -> PHP-Scanner-Server-[version].tar.bz2)
  + Line 19 of download.php, it is a easy fix if you want to patch version 1.2-9
+  * ``sudo sed 's/-Server-Scanner-/-Scanner-Server-/' -i /path/to/download.php``
 
 PHP Scanner Server 1.2-9
 * Typo fixes in README (Along with a couple minor update)
