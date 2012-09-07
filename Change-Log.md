@@ -3,7 +3,7 @@ All release notes are prior to 1.2-9 are in a thread at [ubuntuforums.org](http:
 You are welcome to look through them
 There is also some useful info on the 1st post such as enabling simple scan across your network.
 
-PHP Scanner Server 1.2-9 (upcoming release)
+PHP Scanner Server 1.2-9
 * Typo fixes in README (Along with a couple minor update)
 * Updated Scanner Access Enabler from 1.2 to 1.4 (**This will not update your installed version**)
 * When no scanner is found it will check if www-data is in the lp group and tell you to read the release notes if it is not
@@ -17,3 +17,7 @@ PHP Scanner Server 1.2-9 (upcoming release)
  + extra languages in tesseract are now optional
  + added fortune and cosway (optional)
  + noted additional dependencies (basic system ones that are likely in all minimalist linux installs)
+
+PHP Scanner Server 1.2-10 (Up coming release)
+* Fix file name (PHP-Server-Scanner-[version].tar.bz2 -> PHP-Scanner-Server-[version].tar.bz2)
+ + Line 19 of download.php, it is a easy fix if you want to patch version 1.2-9
