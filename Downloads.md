@@ -1,0 +1,10 @@
+[install.zip](https://github.com/downloads/GM-Script-Writer-62850/PHP-Scanner-Server/install.zip) - Run this bash script via terminal to install PHP-Server-Scanner on *ubuntu (for the lazy) 
+
+[Screenshots.tar.gz](https://github.com/downloads/GM-Script-Writer-62850/PHP-Scanner-Server/Screenshots.tar.gz) - Screenshots of the PHP Scanner Server ([View @ imgur.com](http://imgur.com/a/JyqUQ#0))
+
+[ADF-develmental-copy-of-1.2-9.tar.bz2](https://github.com/downloads/GM-Script-Writer-62850/PHP-Scanner-Server/ADF-develmental-copy-of-1.2-9.tar.bz2) - Developmental version for ADF support, This is for developers who intend to complete support for this feature (future releases will have the code commented out, unless someone completes it)
+
+[PHP-Server-Scanner-1.2-9.tar.bz2](https://github.com/downloads/GM-Script-Writer-62850/PHP-Scanner-Server/PHP-Server-Scanner-1.2-9.tar.bz2)
+
+[PHP-Server-Scanner-1.2-8.tar.bz2](https://github.com/downloads/GM-Script-Writer-62850/PHP-Scanner-Server/PHP-Server-Scanner-1.2-8.tar.bz2)
+
