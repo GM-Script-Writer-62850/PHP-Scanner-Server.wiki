@@ -4,7 +4,7 @@
 
 [ADF-develmental-copy-of-1.2-9.tar.bz2](https://github.com/downloads/GM-Script-Writer-62850/PHP-Scanner-Server/ADF-develmental-copy-of-1.2-9.tar.bz2) - Developmental version for ADF support, This is for developers who intend to complete support for this feature (future releases will have the code commented out, unless someone completes it)
 
-[PHP-Server-Scanner-1.2-9.tar.bz2](https://github.com/downloads/GM-Script-Writer-62850/PHP-Scanner-Server/PHP-Server-Scanner-1.2-9.tar.bz2)
+[PHP-Server-Scanner-1.2-9.tar.bz2](https://github.com/downloads/GM-Script-Writer-62850/PHP-Scanner-Server/PHP-Server-Scanner-1.2-9.tar.bz2) - Version 1.2-9 of PHP Server Scanner
 
-[PHP-Server-Scanner-1.2-8.tar.bz2](https://github.com/downloads/GM-Script-Writer-62850/PHP-Scanner-Server/PHP-Server-Scanner-1.2-8.tar.bz2)
+[PHP-Server-Scanner-1.2-8.tar.bz2](https://github.com/downloads/GM-Script-Writer-62850/PHP-Scanner-Server/PHP-Server-Scanner-1.2-8.tar.bz2) - Version 1.2-8 of PHP Server Scanner
 
