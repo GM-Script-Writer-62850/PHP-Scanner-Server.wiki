@@ -3,10 +3,14 @@ All release notes are prior to 1.2-9 are in a thread at [ubuntuforums.org](http:
 You are welcome to look through them
 There is also some useful info on the 1st post such as enabling simple scan across your network.
 
-PHP Scanner Server 1.2-10 (Up coming release)
+PHP Scanner Server 1.3-0 (Up coming release)
 * Fix file name (PHP-Server-Scanner-[version].tar.bz2 -> PHP-Scanner-Server-[version].tar.bz2)
  + Line 19 of download.php, it is a easy fix if you want to patch version 1.2-9
   * ``sudo sed 's/-Server-Scanner-/-Scanner-Server-/' -i /path/to/download.php``
+* Auto config email port and host based on email address
+* Add support for document feeding scanners
+* Add basic support for multi-page PDF download
+* Add scanning option 'Source' (by product of adding ADF support)
 
 PHP Scanner Server 1.2-9
 * Typo fixes in README (Along with a couple minor update)
