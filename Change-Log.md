@@ -11,6 +11,9 @@ PHP Scanner Server 1.3-1 (upcoming release)
 * Paper sizes are no longer lost when you change scanners if you did not detect paper sizes
 * Added tool tips in the paper size drop-down menu containing metric measurements
 * Changed Dpi to DPI in the quality menu
+* Support scanners that do not accept a ``--source`` parameter
+* Generate a debug console when a page exits from a detected error
+* Fix error handling that used old scan file location
 
 PHP Scanner Server 1.3-0
 * Fix file name (PHP-Server-Scanner-[version].tar.bz2 -> PHP-Scanner-Server-[version].tar.bz2)
