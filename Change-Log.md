@@ -5,7 +5,7 @@ There is also some useful info on the 1st post such as enabling simple scan acro
 
 PHP Scanner Server 1.3-1 (upcoming release)
 * Scans are deleted from the 'Scanned Files' without reloading the page (unless you are using certain unsupported browsers)
-* Now ask for confirmation before deleting scans on the 'Scanned Files' page (<b>No warning on other pages</b>)
+* Now ask for confirmation before deleting individual scans
 * Minor touch ups in the code that have no effect on functionality
 * Added confirmation prompts to delete all scans, paper settings, and scan settings on the 'Configure' page
 
