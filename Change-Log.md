@@ -12,6 +12,7 @@ PHP Scanner Server 1.3-0 (Up coming release)
 * Add basic support for multi-page PDF download
 * Add scanning option 'Source' (by product of adding ADF support)
 * Add developer feature for simulating scanners that you don't have (Line 5 of index.php)
+* Fix where it always said you appear to have over 1 scanner (some how 2 lines got swapped)
 
 PHP Scanner Server 1.2-9
 * Typo fixes in README (Along with a couple minor update)
