@@ -7,7 +7,7 @@ PHP Scanner Server 1.3-1 (upcoming release)
 * Scans are deleted from the 'Scanned Files' without reloading the page (unless you are using certain unsupported browsers)
 * Now ask for confirmation before deleting scans on the 'Scanned Files' page (<b>No warning on other pages</b>)
 * Minor touch ups in the code that have no effect on functionality
-* Added confirmation prompts to delete all scans and delete paper settings
+* Added confirmation prompts to delete all scans and delete paper settings on the 'Configure' page
 
 PHP Scanner Server 1.3-0
 * Fix file name (PHP-Server-Scanner-[version].tar.bz2 -> PHP-Scanner-Server-[version].tar.bz2)
