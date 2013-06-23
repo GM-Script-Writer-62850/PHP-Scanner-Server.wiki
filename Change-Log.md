@@ -8,6 +8,9 @@ PHP Scanner Server 1.3-1 (upcoming release)
 * Now ask for confirmation before deleting individual scans
 * Minor touch ups in the code that have no effect on functionality
 * Added confirmation prompts to delete all scans, paper settings, and scan settings on the 'Configure' page
+* Paper sizes are no longer lost when you change scanners if you did not detect paper sizes
+* Added tool tips in the paper size drop-down menu containing metric measurements
+* Changed Dpi to DPI in the quality menu
 
 PHP Scanner Server 1.3-0
 * Fix file name (PHP-Server-Scanner-[version].tar.bz2 -> PHP-Scanner-Server-[version].tar.bz2)
