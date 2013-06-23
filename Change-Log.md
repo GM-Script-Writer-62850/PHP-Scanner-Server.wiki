@@ -3,6 +3,11 @@ All release notes are prior to 1.2-9 are in a thread at [ubuntuforums.org](http:
 You are welcome to look through them
 There is also some useful info on the 1st post such as enabling simple scan across your network.
 
+PHP Scanner Server 1.3-1 (upcoming release)
+* Scans are deleted from the 'Scanned Files' without reloading the page
+* Now ask for confirmation before deleting scans on the 'Scanned Files' page (**No warning on other pages**)
+* Minor touch ups in the code that have no effect on functionality
+
 PHP Scanner Server 1.3-0
 * Fix file name (PHP-Server-Scanner-[version].tar.bz2 -> PHP-Scanner-Server-[version].tar.bz2)
  + Line 19 of download.php, it is a easy fix if you want to patch version 1.2-9
