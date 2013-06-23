@@ -14,6 +14,7 @@ PHP Scanner Server 1.3-0 (Up coming release)
 * Add developer feature for simulating scanners that you don't have (Line 5 of index.php)
 * Fix where it always said you appear to have over 1 scanner (some how 2 lines got swapped)
 * Update phpmailer to 5.2.6
+* Increase the low disk space warning setting to 2GB from 100MB (free space is measured)
 
 PHP Scanner Server 1.2-9
 * Typo fixes in README (Along with a couple minor update)
