@@ -16,6 +16,7 @@ PHP Scanner Server 1.3-0 (Up coming release)
 * Update phpmailer to 5.2.6
 * Increase the low disk space warning setting to 2GB from 100MB (free space is measured)
 * Add support for a couple more languages in tesseract that are in Ubuntu 13.04
+* No longer jumps to top on the scans page when you click on a pdf download button
 
 PHP Scanner Server 1.2-9
 * Typo fixes in README (Along with a couple minor update)
