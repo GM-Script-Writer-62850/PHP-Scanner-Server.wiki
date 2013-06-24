@@ -3,7 +3,7 @@
 
 2.8MB [Screenshots.tar.gz](https://github.com/downloads/GM-Script-Writer-62850/PHP-Scanner-Server/Screenshots.tar.gz) - Screenshots of the PHP Scanner Server ([View @ imgur.com](http://imgur.com/a/JyqUQ#0))
 
-182.56KB [PHP-Server-Scanner-1.3-1.tar.bz2](http://www.mediafire.com/?2jzcbu752cuar5u) - Version 1.3-0 of PHP Server Scanner
+182.56KB [PHP-Server-Scanner-1.3-1.tar.bz2](http://www.mediafire.com/?2jzcbu752cuar5u) - Version 1.3-1 of PHP Server Scanner
 
 180.40KB [PHP-Server-Scanner-1.3-0.tar.bz2](http://www.mediafire.com/?2g9rew466e126ik) - Version 1.3-0 of PHP Server Scanner
 
