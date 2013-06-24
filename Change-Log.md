@@ -3,7 +3,7 @@ All release notes are prior to 1.2-9 are in a thread at [ubuntuforums.org](http:
 You are welcome to look through them
 There is also some useful info on the 1st post such as enabling simple scan across your network.
 
-PHP Scanner Server 1.3-1 (upcoming release)
+[PHP Scanner Server 1.3-1](http://www.mediafire.com/?2jzcbu752cuar5u)
 * Scans are deleted from the 'Scanned Files' without reloading the page (unless you are using certain unsupported browsers)
 * Now ask for confirmation before deleting individual scans
 * Minor touch ups in the code that have no effect on functionality
@@ -19,7 +19,7 @@ PHP Scanner Server 1.3-1 (upcoming release)
 * Fix file name (PHP-Server-Scanner-[version].tar.bz2 -> PHP-Scanner-Server-[version].tar.bz2) (Again)
 * Add new access enabler: Scanner udev Rule Maker (better than the old one for USB scanners)
 
-PHP Scanner Server 1.3-0
+[PHP Scanner Server 1.3-0](http://www.mediafire.com/?2g9rew466e126ik)
 * Fix file name (PHP-Server-Scanner-[version].tar.bz2 -> PHP-Scanner-Server-[version].tar.bz2)
  + Line 19 of download.php, it is a easy fix if you want to patch version 1.2-9
   * ``sudo sed 's/-Server-Scanner-/-Scanner-Server-/' -i /path/to/download.php``
@@ -34,7 +34,7 @@ PHP Scanner Server 1.3-0
 * Add support for a couple more languages in tesseract that are in Ubuntu 13.04
 * No longer jumps to top on the scans page when you click on a pdf download button
 
-PHP Scanner Server 1.2-9
+[PHP Scanner Server 1.2-9](https://github.com/downloads/GM-Script-Writer-62850/PHP-Scanner-Server/ADF-develmental-copy-of-1.2-9.tar.bz2)
 * Typo fixes in README (Along with a couple minor update)
 * Updated Scanner Access Enabler from 1.2 to 1.4 (**This will not update your installed version**)
 * When no scanner is found it will check if www-data is in the lp group and tell you to read the release notes if it is not
