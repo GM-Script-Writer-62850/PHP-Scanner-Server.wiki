@@ -16,6 +16,7 @@ PHP Scanner Server 1.3-1 (upcoming release)
 * Fix error handling that used old scan file location
 * Fix missing scanner resolutions (DPI) values due to variation caused by having a Flatbed and ADF scanner on the same hardware
 * Fix errors caused by not having a paper.conf file (it can be generated on the 'Configure' page)
+* Fix file name (PHP-Server-Scanner-[version].tar.bz2 -> PHP-Scanner-Server-[version].tar.bz2) (Again)
 
 PHP Scanner Server 1.3-0
 * Fix file name (PHP-Server-Scanner-[version].tar.bz2 -> PHP-Scanner-Server-[version].tar.bz2)
