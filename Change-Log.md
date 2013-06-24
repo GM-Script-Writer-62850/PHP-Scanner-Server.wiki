@@ -14,6 +14,7 @@ PHP Scanner Server 1.3-1 (upcoming release)
 * Support scanners that do not accept a ``--source`` parameter
 * Generate a debug console when a page exits from a detected error
 * Fix error handling that used old scan file location
+* Fix missing scanner resolutions (DPI) values due to variation caused by having a flatbed and adf scanner on the same hardware
 
 PHP Scanner Server 1.3-0
 * Fix file name (PHP-Server-Scanner-[version].tar.bz2 -> PHP-Scanner-Server-[version].tar.bz2)
