@@ -2,6 +2,10 @@ When I release new versions I will put there release notes here.
 All release notes are prior to 1.2-9 are in a thread at [ubuntuforums.org](http://ubuntuforums.org/showthread.php?p=11752538#post11752538).
 You are welcome to look through them
 There is also some useful info on the 1st post such as enabling simple scan across your network.
+[PHP Scanner Server 1.3-2](http://www.mediafire.com/?j9rajg557xg8px5)
+* Fix bug that occurs if the number of configured scanners changes (affected users currently on the scanner page during the change)
+* Add change log link to README
+* Enhancement for the 'Scanner udev Rule Maker'
 
 [PHP Scanner Server 1.3-1](http://www.mediafire.com/?2jzcbu752cuar5u)
 * Scans are deleted from the 'Scanned Files' without reloading the page (unless you are using certain unsupported browsers)
