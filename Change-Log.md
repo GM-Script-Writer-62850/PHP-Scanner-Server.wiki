@@ -5,7 +5,7 @@ There is also some useful info on the 1st post such as enabling simple scan acro
 
 PHP Scanner Server 1.3-3 (Future Release)
 * Fix 1st box header on the 'Access Enabler' page [Commit](https://github.com/GM-Script-Writer-62850/PHP-Scanner-Server/commit/8e96b3f0dc0ce5e23dd3f434d6694f53b4bd31d4#inc/enabler.php)
-* Make sure required directories exist, if not attempt to create and inform user of issue if needed commit #2be3efc
+* Make sure required directories exist, if not attempt to create and inform user of issue if needed [Commit](https://github.com/GM-Script-Writer-62850/PHP-Scanner-Server/commit/2be3efc762e3cb4dea27745a14911f7c22698969#index.php)
 
 [PHP Scanner Server 1.3-2](http://www.mediafire.com/?j9rajg557xg8px5)
 * Fix bug that occurs if the number of configured scanners changes (affected users currently on the scanner page during the change)
