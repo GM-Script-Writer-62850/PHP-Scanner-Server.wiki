@@ -1,5 +1,3 @@
-commit 2be3efc762e3cb4dea27745a14911f7c22698969
-
 When I release new versions I will put there release notes here.
 All release notes are prior to 1.2-9 are in a thread at [ubuntuforums.org](http://ubuntuforums.org/showthread.php?p=11752538#post11752538).
 You are welcome to look through them
