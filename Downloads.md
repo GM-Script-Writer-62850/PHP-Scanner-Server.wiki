@@ -1,3 +1,4 @@
+<s>1KB [install.zip](https://github.com/downloads/GM-Script-Writer-62850/PHP-Scanner-Server/install.zip) - Run this bash script via terminal to install PHP-Server-Scanner on *ubuntu (for the lazy)</s>
 1KB [install.zip](https://github.com/downloads/GM-Script-Writer-62850/PHP-Scanner-Server/install.zip) - Run this bash script via terminal to install PHP-Server-Scanner on *ubuntu (for the lazy) 
 
 2.8MB [Screenshots.tar.gz](https://github.com/downloads/GM-Script-Writer-62850/PHP-Scanner-Server/Screenshots.tar.gz) - Screenshots of the PHP Scanner Server ([View @ imgur.com](http://imgur.com/a/JyqUQ#0))
