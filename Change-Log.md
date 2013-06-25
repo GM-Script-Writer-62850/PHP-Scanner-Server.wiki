@@ -13,9 +13,9 @@ There is also some useful info on the 1st post such as enabling simple scan acro
 * Don't use [eval](http://www.w3schools.com/jsref/jsref_eval.asp) to load saved settings [[Commited](../commit/5b758e3548b9880cc4f3cdefd1a509d61ea7a5e1#diff-1)]
 * Add update checker to the 'Configure' page [[Commited](../commit/140e2012c899b75b5ca0c242a3ca652aa4778454)]
 * Workaround for libusb based scanners using a non-static device paths [[Commited](../commit/284b33b89826a73d9d5b03548fa5f47042e4fe52#diff-1)]
-* Allow user to view help data for each scanner source from the 'Device List' page
+* Allow user to view help data for each scanner source from the 'Device List' page [[Commited](../commit/be336f5d8878ef6029be1940ed9032339f97408a)]
 * Fix missing scanner resolutions (DPI) values due to variation caused by having a Flatbed and ADF scanner on the same hardware [[Commited](../commit/131f8cbcf770e8d5120a2355b0e8489dd2375fd1)]
-* Add Duplex support (Double sided scanning)
+* Add Duplex support (Double sided scanning) [[Commited](../commit/be336f5d8878ef6029be1940ed9032339f97408a)]
 
 [PHP Scanner Server 1.3-2](http://www.mediafire.com/?j9rajg557xg8px5)
 * Fix bug that occurs if the number of configured scanners changes (affected users currently on the scanner page during the change)
