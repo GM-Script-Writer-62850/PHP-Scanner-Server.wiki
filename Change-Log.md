@@ -11,6 +11,7 @@ There is also some useful info on the 1st post such as enabling simple scan acro
  + Also includes a edit that changed the variable name so something more logical
 * Fix issue deleting scanner settings with a ``&`` in the file name [[Commited](../commit/5b758e3548b9880cc4f3cdefd1a509d61ea7a5e1#diff-0)]
 * Don't use [eval](http://www.w3schools.com/jsref/jsref_eval.asp) to load saved settings [[Commited](../commit/5b758e3548b9880cc4f3cdefd1a509d61ea7a5e1#diff-1)]
+* Add update checker to the 'Configure' page [[Commited](../commit/140e2012c899b75b5ca0c242a3ca652aa4778454)]
 
 [PHP Scanner Server 1.3-2](http://www.mediafire.com/?j9rajg557xg8px5)
 * Fix bug that occurs if the number of configured scanners changes (affected users currently on the scanner page during the change)
