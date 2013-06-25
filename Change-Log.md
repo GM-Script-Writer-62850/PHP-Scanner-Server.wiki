@@ -14,7 +14,8 @@ There is also some useful info on the 1st post such as enabling simple scan acro
 * Add update checker to the 'Configure' page [[Commited](../commit/140e2012c899b75b5ca0c242a3ca652aa4778454)]
 * Workaround for libusb based scanners using a non-static device paths [[Commited](../commit/284b33b89826a73d9d5b03548fa5f47042e4fe52#diff-1)]
 * Allow user to view help data for each scanner source from the 'Device List' page
-* Fix missing scanner resolutions (DPI) values due to variation caused by having a Flatbed and ADF scanner on the same hardware [[Commited](../commit/131f8cbcf770e8d5120a2355b0e8489dd2375fd1)
+* Fix missing scanner resolutions (DPI) values due to variation caused by having a Flatbed and ADF scanner on the same hardware [[Commited](../commit/131f8cbcf770e8d5120a2355b0e8489dd2375fd1)]
+* Add Duplex support (Double sided scanning)
 
 [PHP Scanner Server 1.3-2](http://www.mediafire.com/?j9rajg557xg8px5)
 * Fix bug that occurs if the number of configured scanners changes (affected users currently on the scanner page during the change)
