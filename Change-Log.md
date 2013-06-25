@@ -4,8 +4,8 @@ You are welcome to look through them
 There is also some useful info on the 1st post such as enabling simple scan across your network.
 
 [PHP Scanner Server 1.3-4 (Future Release)](../archive/master.tar.gz)
-* Grammar fix on the 'Scanner List' page "The $SOURCE supports" -> "The '$SOURCE' source supports"
- + $SOURCE can be ADF, Flatbed, Normal, Auto, Transparency, Negative, etc.
+* Grammar fix on the 'Scanner List' page ``"The $SOURCE supports"`` -> ``"The '$SOURCE' source supports"``
+ + ``$SOURCE`` can be ADF, Flatbed, Normal, Auto, Transparency, Negative, etc.
 * This Place Holder, the below version is the latest available
 
 [PHP Scanner Server 1.3-3](http://www.mediafire.com/?b8m118olo11r4az)
