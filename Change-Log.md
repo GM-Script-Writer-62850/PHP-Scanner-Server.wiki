@@ -10,6 +10,7 @@ There is also some useful info on the 1st post such as enabling simple scan acro
 * Different scanner sources can have different values for mode, width, and height (even on the same physical bay @.@)
  + Reorder Scanner options
  + Changes to the 'Scanner List' page
+* When deleting all scans do it will real php, not the shell
 * This Place Holder, the below version is the latest available
 
 [PHP Scanner Server 1.3-3](http://www.mediafire.com/?b8m118olo11r4az)
