@@ -3,7 +3,7 @@ All release notes are prior to 1.2-9 are in a thread at [ubuntuforums.org](http:
 You are welcome to look through them
 There is also some useful info on the 1st post such as enabling simple scan across your network.
 
-PHP Scanner Server 1.3-3 (Future Release)
+[PHP Scanner Server 1.3-3 (Future Release)](https://github.com/GM-Script-Writer-62850/PHP-Scanner-Server/archive/master.tar.gz)
 * Fix 1st box header on the 'Access Enabler' page [[Commited](https://github.com/GM-Script-Writer-62850/PHP-Scanner-Server/commit/8e96b3f0dc0ce5e23dd3f434d6694f53b4bd31d4#inc/enabler.php)]
 * Make sure required directories exist, if not attempt to create and inform user of issue if needed [[Commited](https://github.com/GM-Script-Writer-62850/PHP-Scanner-Server/commit/2be3efc762e3cb4dea27745a14911f7c22698969#index.php)]
 * Add confirm prompt to delete scanner setting [[Commited](https://github.com/GM-Script-Writer-62850/PHP-Scanner-Server/commit/5b758e3548b9880cc4f3cdefd1a509d61ea7a5e1#diff-0)]
