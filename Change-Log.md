@@ -10,7 +10,7 @@ PHP Scanner Server 1.3-3 (Future Release)
 * Fix issue with loading saved settings caused by adding the source menu [[Commited](https://github.com/GM-Script-Writer-62850/PHP-Scanner-Server/commit/5b758e3548b9880cc4f3cdefd1a509d61ea7a5e1#diff-2)]
  + Also include a edit that changed the variable name so something more logical
 * Fix issue deleting scanner settings with a ``&`` in the file name [[Commited](https://github.com/GM-Script-Writer-62850/PHP-Scanner-Server/commit/5b758e3548b9880cc4f3cdefd1a509d61ea7a5e1#diff-0)]
-* Don't use [eval](http://www.w3schools.com/jsref/jsref_eval.asp) to load saved settings [[commited](https://github.com/GM-Script-Writer-62850/PHP-Scanner-Server/commit/5b758e3548b9880cc4f3cdefd1a509d61ea7a5e1#diff-1)]
+* Don't use [eval](http://www.w3schools.com/jsref/jsref_eval.asp) to load saved settings [[Commited](https://github.com/GM-Script-Writer-62850/PHP-Scanner-Server/commit/5b758e3548b9880cc4f3cdefd1a509d61ea7a5e1#diff-1)]
 
 [PHP Scanner Server 1.3-2](http://www.mediafire.com/?j9rajg557xg8px5)
 * Fix bug that occurs if the number of configured scanners changes (affected users currently on the scanner page during the change)
