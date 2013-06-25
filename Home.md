@@ -1,4 +1,4 @@
-Everything you need for installing this is on the [code page](../)  
+Everything you need for installing this is on the [code page](./)  
 I know you would like to see how it looks before installing so there are [screenshots](/downloads/GM-Script-Writer-62850/PHP-Scanner-Server/Screenshots.tar.gz) available on the [download page](../wiki/Downloads)
 
 I will be keeping download-able versions on the [download page](../wiki/Downloads) for convenience.  
