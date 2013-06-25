@@ -31,7 +31,7 @@ There is also some useful info on the 1st post such as enabling simple scan acro
 * Support scanners that do not accept a ``--source`` parameter
 * Generate a debug console when a page exits from a detected error
 * Fix error handling that used old scan file location
-* Fix missing scanner resolutions (DPI) values due to variation caused by having a Flatbed and ADF scanner on the same hardware
+* <s>Fix missing scanner resolutions (DPI) values due to variation caused by having a Flatbed and ADF scanner on the same hardware</s>
 * Fix errors caused by not having a paper.conf file (it can be generated on the 'Configure' page)
 * Fix file name (PHP-Server-Scanner-[version].tar.bz2 -> PHP-Scanner-Server-[version].tar.bz2) (Again)
 * Add new access enabler: Scanner udev Rule Maker (better than the old one for USB scanners)
