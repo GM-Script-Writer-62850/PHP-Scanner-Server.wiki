@@ -2,7 +2,13 @@ When I release new versions I will put there release notes here.
 All release notes are prior to 1.2-9 are in a thread at [ubuntuforums.org](http://ubuntuforums.org/showthread.php?p=11752538#post11752538).
 You are welcome to look through them
 There is also some useful info on the 1st post such as enabling simple scan across your network.
-<!--[PHP Scanner Server 1.3-5 (Future Release)](../archive/master.tar.gz)-->
+[PHP Scanner Server 1.3-5 (Future Release)](../archive/master.tar.gz)
+* **This stuff has not yet been committed**
+* Update deprecated code in imgAreaSelect's jquery.min.js (Firefox Nightly told me about the issue)
+* Implement Rotate preview in browsers that support it (IE is not one of them)
+ + Crop is applied before rotate, rotate is disabled onscreen while slowing the rotation preview
+* Implement Brightness and Contrast previews (Webkit based only)
+* Implement workaround for CSS column issue on scans page in webkit based browsers
 
 [PHP Scanner Server 1.3-4](http://www.mediafire.com/?yiue5da8qq91d5v) [[commited](../commit/ad68035d923c185b88864a9467eebbc62ccfd3b8)]
 * Grammar fix on the 'Scanner List' page ``"The $SOURCE supports"`` -> ``"The '$SOURCE' source supports"``
