@@ -9,6 +9,8 @@ There is also some useful info on the 1st post such as enabling simple scan acro
  + Crop is applied before rotate, rotate is disabled onscreen while slowing the rotation preview
 * Implement Brightness and Contrast previews (Webkit based only)
 * Implement workaround for CSS column issue on scans page in webkit based browsers
+ + The issue hides the tool-tip on the scan preview image
+ + Still cuts the edge of the Email tool-tip off
 
 [PHP Scanner Server 1.3-4](http://www.mediafire.com/?yiue5da8qq91d5v) [[commited](../commit/ad68035d923c185b88864a9467eebbc62ccfd3b8)]
 * Grammar fix on the 'Scanner List' page ``"The $SOURCE supports"`` -> ``"The '$SOURCE' source supports"``
