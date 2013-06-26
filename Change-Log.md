@@ -17,6 +17,7 @@ There is also some useful info on the 1st post such as enabling simple scan acro
 * Add metric measurements to the bay sizes on the 'Scanner List' page via tool-tip
 * Add tool-tips to the options on the scan/edit pages
 * Change rotate to work from -180 to +180 (my brain does not like 0-360)
+* Make old scan deleter to not delete half a file set (Preview + Scan = Set)
 * None of the above has been commited, the below version is the latest available
 
 [PHP Scanner Server 1.3-3](http://www.mediafire.com/?b8m118olo11r4az)
