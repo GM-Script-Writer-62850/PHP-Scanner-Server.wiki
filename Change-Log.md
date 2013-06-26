@@ -16,7 +16,7 @@ There is also some useful info on the 1st post such as enabling simple scan acro
 * Add a few more sample scanners (it is a dev feature)
 * Add metric measurements to the bay sizes on the 'Scanner List' page via tool-tip
 * Add tool-tips to the options on the scan/edit pages
-* Change rotate to work from -180 to +180 (my brain does not like 0-360)
+* Change rotate options
 * Make old scan deleter to not delete half a file set (Preview + Scan = Set)
 * Change default time from 1hr to 24hrs in cleaner.php
 * Fix various spelling errors
