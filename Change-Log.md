@@ -11,6 +11,7 @@ There is also some useful info on the 1st post such as enabling simple scan acro
 * Implement workaround for CSS column issue on scans page in webkit based browsers
  + The issue hides the tool-tip on the scan preview image
  + Still cuts the edge of the Email tool-tip off
+* Better tool-tip for paper sizes menu on scan page
 
 [PHP Scanner Server 1.3-4](http://www.mediafire.com/?yiue5da8qq91d5v) [[commited](../commit/ad68035d923c185b88864a9467eebbc62ccfd3b8)]
 * Grammar fix on the 'Scanner List' page ``"The $SOURCE supports"`` -> ``"The '$SOURCE' source supports"``
