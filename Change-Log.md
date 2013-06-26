@@ -7,7 +7,6 @@ There is also some useful info on the 1st post such as enabling simple scan acro
 [PHP Scanner Server 1.3-4](http://www.mediafire.com/?yiue5da8qq91d5v)
 * Grammar fix on the 'Scanner List' page ``"The $SOURCE supports"`` -> ``"The '$SOURCE' source supports"``
  + ``$SOURCE`` can be ADF, Flatbed, Normal, Auto, Transparency, Negative, etc.
- + If this bothers you it is on [line 616 of index.php](../blob/master/index.php#L616)
 * Different scanner sources can have different values for mode, width, and height (even on the same physical bay @.@)
  + Reorder Scanner options
  + Changes to the 'Scanner List' page
