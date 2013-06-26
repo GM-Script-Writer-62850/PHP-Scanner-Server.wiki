@@ -18,7 +18,8 @@ There is also some useful info on the 1st post such as enabling simple scan acro
 * Add tool-tips to the options on the scan/edit pages
 * Change rotate to work from -180 to +180 (my brain does not like 0-360)
 * Make old scan deleter to not delete half a file set (Preview + Scan = Set)
-* None of the above has been commited, the below version is the latest available
+* Change default time from 1hr to 24hrs in cleaner.php
+* None of the above have been commited (yet), the below version is the latest available
 
 [PHP Scanner Server 1.3-3](http://www.mediafire.com/?b8m118olo11r4az)
 * Fix 1st box header on the 'Access Enabler' page [[Commited](../commit/8e96b3f0dc0ce5e23dd3f434d6694f53b4bd31d4#inc/enabler.php)]
