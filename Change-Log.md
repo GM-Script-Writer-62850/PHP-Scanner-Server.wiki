@@ -14,6 +14,7 @@ There is also some useful info on the 1st post such as enabling simple scan acro
 * Add size info to full scan
 * Fix bug with cropping: ``+repage`` goes before ``-crop`` not after
 * Add a few more sample scanners (it is a dev feature)
+* Add metric measurements to the bay sizes on the 'Scanner List' page via tool-tip
 * None of the above has been commited, the below version is the latest available
 
 [PHP Scanner Server 1.3-3](http://www.mediafire.com/?b8m118olo11r4az)
