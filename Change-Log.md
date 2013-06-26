@@ -2,8 +2,9 @@ When I release new versions I will put there release notes here.
 All release notes are prior to 1.2-9 are in a thread at [ubuntuforums.org](http://ubuntuforums.org/showthread.php?p=11752538#post11752538).
 You are welcome to look through them
 There is also some useful info on the 1st post such as enabling simple scan across your network.
+<!--[PHP Scanner Server 1.3-5 (Future Release)](../archive/master.tar.gz)-->
 
-[PHP Scanner Server 1.3-4 (Future Release)](../archive/master.tar.gz)
+[PHP Scanner Server 1.3-4](http://www.mediafire.com/?yiue5da8qq91d5v)
 * Grammar fix on the 'Scanner List' page ``"The $SOURCE supports"`` -> ``"The '$SOURCE' source supports"``
  + ``$SOURCE`` can be ADF, Flatbed, Normal, Auto, Transparency, Negative, etc.
  + If this bothers you it is on [line 616 of index.php](../blob/master/index.php#L616)
