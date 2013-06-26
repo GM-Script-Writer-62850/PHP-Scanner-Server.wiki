@@ -11,8 +11,8 @@ There is also some useful info on the 1st post such as enabling simple scan acro
  + Reorder Scanner options
  + Changes to the 'Scanner List' page
 * When deleting all scans do it will real php, not the shell
-* None of the above has been commited, the below version is the latest available
 * Add size info to full scan
+* None of the above has been commited, the below version is the latest available
 
 [PHP Scanner Server 1.3-3](http://www.mediafire.com/?b8m118olo11r4az)
 * Fix 1st box header on the 'Access Enabler' page [[Commited](../commit/8e96b3f0dc0ce5e23dd3f434d6694f53b4bd31d4#inc/enabler.php)]
