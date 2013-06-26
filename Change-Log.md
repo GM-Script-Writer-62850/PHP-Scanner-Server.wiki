@@ -4,7 +4,7 @@ You are welcome to look through them
 There is also some useful info on the 1st post such as enabling simple scan across your network.
 <!--[PHP Scanner Server 1.3-5 (Future Release)](../archive/master.tar.gz)-->
 
-[PHP Scanner Server 1.3-4](http://www.mediafire.com/?yiue5da8qq91d5v)
+[PHP Scanner Server 1.3-4](http://www.mediafire.com/?yiue5da8qq91d5v) [[commited](../commit/ad68035d923c185b88864a9467eebbc62ccfd3b8)]
 * Grammar fix on the 'Scanner List' page ``"The $SOURCE supports"`` -> ``"The '$SOURCE' source supports"``
  + ``$SOURCE`` can be ADF, Flatbed, Normal, Auto, Transparency, Negative, etc.
 * Different scanner sources can have different values for mode, width, and height (even on the same physical bay @.@)
@@ -20,7 +20,6 @@ There is also some useful info on the 1st post such as enabling simple scan acro
 * Make old scan deleter to not delete half a file set (Preview + Scan = Set)
 * Change default time from 1hr to 24hrs in cleaner.php
 * Fix various spelling errors
-* None of the above have been commited (yet), the below version is the latest available
 
 [PHP Scanner Server 1.3-3](http://www.mediafire.com/?b8m118olo11r4az)
 * Fix 1st box header on the 'Access Enabler' page [[Commited](../commit/8e96b3f0dc0ce5e23dd3f434d6694f53b4bd31d4#inc/enabler.php)]
