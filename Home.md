@@ -54,7 +54,7 @@ I know you would like to see how it looks before installing so there are [screen
 * Simulate scanners for development
 * Print scans
  + Requires client have a configured printer
-* Supports most browser
+* Supports most browsers
  + See [README](blob/master/README)
 * Check for updates from the configuration page
  + Requires a Internet connection on the server
