@@ -34,6 +34,7 @@ I know you would like to see how it looks before installing so there are [screen
 * Download a zip file of scans (useful for some phones)
 * Diagnostic features (Error handling/debug info)
  + Can even can give you fortunes in the debug console at every page load
+  + Can be disabled at the top of [index.php](blob/master/index.php#L4)
  + Tell you how to fix common issues
 * Secure (don't allow unchecked access to the command line)
 * Designed for collaborative projects
@@ -52,7 +53,7 @@ I know you would like to see how it looks before installing so there are [screen
 * Able to auto delete old scans
  + Not enabled by default
 * Simulate scanners for development
- + Option at the top of [index.php](blob/master/index.php)
+ + Option at the top of [index.php](blob/master/index.php#L5)
 * Print scans
  + Requires client have a configured printer
 * Supports most browsers
