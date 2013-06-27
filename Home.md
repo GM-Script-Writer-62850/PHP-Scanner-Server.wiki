@@ -32,7 +32,7 @@ Features:
 * Diagnostic features (Error handling/debug info)
 * Secure (don't allow unchecked access to the command line)
 * Designed for collaborative projects
-* Email scans
+* Email scans directly from the server using your own email account
  + Auto detect email server outgoing port and host name as well as [Thunderbird](https://www.mozilla.org/en-US/thunderbird/)
 * Upload scans to the Internet ([imgur.com](http://imgur.com))
 * User friendly (you don't need to take a class to use it)
@@ -52,6 +52,7 @@ Features:
 * Supports most browser
  + See README
 * Advertisement free (no ads)
+ + Does saying "Scanned with PHP Scanner Server" in emails count as a add? (It is mainly to keep you from getting blamed for lack of fancy formating in the email)
 
 
 I will be keeping download-able versions on the [download page](./wiki/Downloads) for convenience.  
