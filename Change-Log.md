@@ -3,8 +3,7 @@ All release notes are prior to 1.2-9 are in a thread at [ubuntuforums.org](http:
 You are welcome to look through them
 There is also some useful info on the 1st post such as enabling simple scan across your network.
 
-[PHP Scanner Server 1.3-6](../archive/master.tar.gz)
-* **This has not been committed yet**
+[PHP Scanner Server 1.3-6](../archive/master.tar.gz) (Currently under development, [commited](../commit/6badd8038ea0a3dd383455982014277ab8985228))
 * Auto update checker (can be disabled at the top of index.php)
 * Fix possible error caused by libusb scanners not being plugged in
 * Update Imgur icon
