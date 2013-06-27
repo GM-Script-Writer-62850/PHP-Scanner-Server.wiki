@@ -62,6 +62,7 @@ I know you would like to see how it looks before installing so there are [screen
 * Advertisement free (no ads)
  + Does saying "Scanned with PHP Scanner Server" in emails count as a add? (It is mainly to keep you from getting blamed for lack of fancy formating in the email)
 
+### Notes
 
 I will be keeping download-able versions on the [download page](./wiki/Downloads) for convenience.  
 I will leave plenty of old version there at least until disk space becomes a issue.
