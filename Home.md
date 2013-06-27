@@ -33,6 +33,8 @@ Features:
  + Both single page and multi page
 * Download a zip file of scans (useful for some phones)
 * Diagnostic features (Error handling/debug info)
+ + Can even can give you fortunes in the debug console at every page load
+ + Tell you how to fix common issues
 * Secure (don't allow unchecked access to the command line)
 * Designed for collaborative projects
 * Email scans directly from the server using your own email account
@@ -54,6 +56,9 @@ Features:
  + Requires client have a configured printer
 * Supports most browser
  + See [README](blob/master/README)
+* Check for updates from the configuration page
+ + Requires a Internet connection on the server
+ + Will have a auto update notifier option in the future
 * Advertisement free (no ads)
  + Does saying "Scanned with PHP Scanner Server" in emails count as a add? (It is mainly to keep you from getting blamed for lack of fancy formating in the email)
 
