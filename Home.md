@@ -1,6 +1,59 @@
 Everything you need for installing this is on the [code page](./), but there is a easy installer on the [downloads page](./wiki/Downloads)
 I know you would like to see how it looks before installing so there are [screenshots](/downloads/GM-Script-Writer-62850/PHP-Scanner-Server/Screenshots.tar.gz) available on the [download page](../wiki/Downloads)
 
+
+Project Goals:
+* Provide me with a through learning experience with PHP (I would say that was accomplished, but you be the judge)
+* Provide a full featured open source web based scanner suitable for use in a professional use environment
+ + Obviously that allows you to scan from your smart phone
+ + Would this require a fancy user name and login system? (may add this for version 2.0 or 3.0)
+* Provide a equivalent to or better service than any desktop GUI software for scanning
+ + Flatbed scanning in batch mode with prompt to continue is not feasible as far I am aware
+* Include basic to moderate image editing for scans
+* Make similar software (both propitiatory and open-source) look incomplete by comparison
+
+Features:
+* Optical Character Recognition (OCR)
+ + Supports [many languages](../blob/master/inc/langs.json)
+* Flatbed Scanning
+* Document Feeder scanning (given hardware supports it)
+* Double sided scanning (given hardware supports it)
+* Edit scans
+ + Both images and text files
+ + Image Contrast
+ + Image Brightness
+ + Rotate images
+ + Scale images (make them bigger/smaller)
+ + Crop images (using [imgAreaSelect](http://odyniec.net/projects/imgareaselect/) for the UI)
+ + Change the color mode [Line Art (black and white no gray), Grayscale, and color]
+* Download PDF copies of images
+ + Both single page and multi page
+* Download a zip file of scans (useful for some phones)
+* Diagnostic features (Error handling/debug info)
+* Secure (don't allow unchecked access to the command line)
+* Designed for collaborative projects
+* Email scans
+ + Auto detect email server outgoing port and host name as well as [Thunderbird](https://www.mozilla.org/en-US/thunderbird/)
+* Upload scans to the Internet ([imgur.com](http://imgur.com))
+* User friendly (you don't need to take a class to use it)
+ + Only offers options options compatible with your hardware
+* Customizable color theme
+* Store custom scan settings
+* Store custom paper sizes
+ + It also can detect paper sizes from the system
+* Display measurements in inches and millimeters (in tool-tips)
+* Supports multiple scanners at the same time
+ + Supports networked scanners also
+* Able to auto delete old scans
+ + Not enabled by default
+* Simulate scanners for development
+* Print scans
+ + Requires client have a configured printer
+* Supports most browser
+ + See README
+* Advertisement free (no ads)
+
+
 I will be keeping download-able versions on the [download page](./wiki/Downloads) for convenience.  
 I will leave plenty of old version there at least until disk space becomes a issue.
 
