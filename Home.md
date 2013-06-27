@@ -14,7 +14,7 @@ Project Goals:
 
 Features:
 * Optical Character Recognition (OCR)
- + Supports [many languages](../blob/master/inc/langs.json)
+ + Supports [many languages](blob/master/inc/langs.json)
 * Flatbed Scanning
 * Document Feeder scanning (given hardware supports it)
 * Double sided scanning (given hardware supports it)
@@ -50,7 +50,7 @@ Features:
 * Print scans
  + Requires client have a configured printer
 * Supports most browser
- + See README
+ + See [README](blob/master/README)
 * Advertisement free (no ads)
  + Does saying "Scanned with PHP Scanner Server" in emails count as a add? (It is mainly to keep you from getting blamed for lack of fancy formating in the email)
 
