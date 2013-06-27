@@ -2,7 +2,7 @@ When I release new versions I will put there release notes here.
 All release notes are prior to 1.2-9 are in a thread at [ubuntuforums.org](http://ubuntuforums.org/showthread.php?p=11752538#post11752538).
 You are welcome to look through them
 There is also some useful info on the 1st post such as enabling simple scan across your network.
-[PHP Scanner Server 1.3-5](../archive/master.tar.gz) [commited](../commit/59e953d8acf0ed6ff098d74da55ee8ef975d192b)
+[PHP Scanner Server 1.3-5](../archive/master.tar.gz) [[commited](../commit/59e953d8acf0ed6ff098d74da55ee8ef975d192b)]
 * Update deprecated code in imgAreaSelect's jquery.min.js (Firefox Nightly told me about the issue)
 * Implement Rotate preview in browsers that support it (IE is not one of them)
  + Crop is applied before rotate, rotate is disabled onscreen while slowing the rotation preview
