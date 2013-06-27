@@ -12,6 +12,7 @@ There is also some useful info on the 1st post such as enabling simple scan acro
  + The issue hides the tool-tip on the scan preview image
  + Still cuts the edge of the Email tool-tip off
 * Better tool-tip for paper sizes menu on scan page
+* Fix issue with duplex scanning caused by out of order code
 
 [PHP Scanner Server 1.3-4](http://www.mediafire.com/?yiue5da8qq91d5v) [[commited](../commit/ad68035d923c185b88864a9467eebbc62ccfd3b8)]
 * Grammar fix on the 'Scanner List' page ``"The $SOURCE supports"`` -> ``"The '$SOURCE' source supports"``
