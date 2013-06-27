@@ -33,9 +33,11 @@ I know you would like to see how it looks before installing so there are [screen
  + Both single page and multi page
 * Download a zip file of scans (useful for some phones)
 * Diagnostic features (Error handling/debug info)
- + Can even can give you fortunes in the debug console at every page load
-  + Can be disabled at the top of [index.php](blob/master/index.php#L4)
+ + Can even can give you fortunes in the debug console at every page load<br>
+Can be disabled at the top of [index.php](blob/master/index.php#L4)
  + Tell you how to fix common issues
+* Warn about low disk space
+ + Defined on at the top of [index.php](blob/master/index.php#L3)
 * Secure (don't allow unchecked access to the command line)
 * Designed for collaborative projects
 * Email scans directly from the server using your own email account
