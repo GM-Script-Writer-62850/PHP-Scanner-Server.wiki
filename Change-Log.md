@@ -8,7 +8,7 @@ There is also some useful info on the 1st post such as enabling simple scan acro
 * Auto update checker (can be disabled at the top of index.php)
 * Fix possible error caused by libusb scanners not being plugged in
 * Update Imgur icon
-* Replace the 'PDF Downloader' on the all scans page with a 'Bulk Downloader'
+* Replace the 'PDF Operations' on the all scans page with a 'Bulk Downloader'
 * Fix issue with Bulk PDF downloads that results in blank pages in some situations
  + If you want a patch 1.3-5:<br>[in download.php on line 39](../blob/master/download.php#L39) ``shell_exec($cmd."/tmp/$file")`` -> ``shell_exec("$cmd+repage /tmp/$file")``
 * Email now supports insecure email services
