@@ -52,6 +52,7 @@ I know you would like to see how it looks before installing so there are [screen
 * Able to auto delete old scans
  + Not enabled by default
 * Simulate scanners for development
+ + Option at the top of [index.php](blob/master/index.php)
 * Print scans
  + Requires client have a configured printer
 * Supports most browsers
