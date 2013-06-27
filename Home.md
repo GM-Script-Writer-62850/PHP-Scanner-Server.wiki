@@ -59,7 +59,7 @@ Can be disabled at the top of [index.php](blob/master/index.php#L4)
 * Print scans
  + Requires client have a configured printer
 * Supports most browsers
- + See [README](blob/master/README)
+ + See [README](blob/master/README#L120)
 * Check for updates from the configuration page
  + Requires a Internet connection on the server
  + Will have a auto update notifier option in the future
