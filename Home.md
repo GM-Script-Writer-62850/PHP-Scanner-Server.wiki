@@ -14,7 +14,7 @@ Project Goals:
 
 Features:
 * Easy to install
- + Auto installer on the [download](Downloads) page for Ubuntu
+ + Quick installer on the [download](./wiki/Downloads) page for Ubuntu
  + Manual instructions in the [README](blob/master/README)
 * Optical Character Recognition (OCR)
  + Supports [many languages](blob/master/inc/langs.json)
