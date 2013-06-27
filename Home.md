@@ -13,6 +13,9 @@ Project Goals:
 * Make similar software (both propitiatory and open-source) look incomplete by comparison
 
 Features:
+* Easy to install
+ + Auto installer on the [download](Downloads) page for Ubuntu
+ + Manual instructions in the [README](blob/master/README)
 * Optical Character Recognition (OCR)
  + Supports [many languages](blob/master/inc/langs.json)
 * Flatbed Scanning
