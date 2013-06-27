@@ -2,7 +2,7 @@ Everything you need for installing this is on the [code page](./), but there is 
 I know you would like to see how it looks before installing so there are [screenshots](/downloads/GM-Script-Writer-62850/PHP-Scanner-Server/Screenshots.tar.gz) available on the [download page](../wiki/Downloads)
 
 
-## Project Goals:
+### Project Goals:
 * Provide me with a through learning experience with PHP (I would say that was accomplished, but you be the judge)
 * Provide a full featured open source web based scanner suitable for use in a professional use environment
  + Obviously that allows you to scan from your smart phone
@@ -12,7 +12,7 @@ I know you would like to see how it looks before installing so there are [screen
 * Include basic to moderate image editing for scans
 * Make similar software (both propitiatory and open-source) look incomplete by comparison
 
-## Features:
+### Features:
 * Easy to install
  + Quick installer on the [download](./wiki/Downloads) page for Ubuntu
  + Manual instructions in the [README](blob/master/README)
