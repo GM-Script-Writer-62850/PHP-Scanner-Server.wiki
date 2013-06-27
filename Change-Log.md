@@ -8,6 +8,7 @@ There is also some useful info on the 1st post such as enabling simple scan acro
 * Implement Rotate preview in browsers that support it (IE is not one of them)
  + Crop is applied before rotate, rotate is disabled onscreen while slowing the rotation preview
 * Implement Brightness and Contrast previews (Webkit based only)
+ + https://developer.mozilla.org/en-US/docs/Web/CSS/filter
 * Implement workaround for CSS column issue on scans page in webkit based browsers
  + The issue hides the tool-tip on the scan preview image
  + Still cuts the edge of the Email tool-tip off
