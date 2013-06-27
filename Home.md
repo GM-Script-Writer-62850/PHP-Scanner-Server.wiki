@@ -17,7 +17,7 @@ Features:
  + Quick installer on the [download](./wiki/Downloads) page for Ubuntu
  + Manual instructions in the [README](blob/master/README)
 * Optical Character Recognition (OCR)
- + Supports [many languages](blob/master/inc/langs.json)
+ + Supports [many languages](blob/master/inc/langs.json) requires you install them, the scanner will detect and use whatever you have installed
 * Flatbed Scanning
 * Document Feeder scanning (given hardware supports it)
 * Double sided scanning (given hardware supports it)
