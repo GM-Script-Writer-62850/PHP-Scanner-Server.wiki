@@ -10,7 +10,7 @@ There is also some useful info on the 1st post such as enabling simple scan acro
 * Update Imgur icon
 * Replace the 'PDF Downloader' on the all scans page with a 'Bulk Downloader'
 * Fix issue with Bulk PDF downloads that results in blank pages in some situations
- + If you want a patch:<br>[in download.php on line 39](../blob/master/download.php#L39) ``shell_exec($cmd."/tmp/$file")`` -> ``shell_exec("$cmd+repage /tmp/$file")``
+ + If you want a patch 1.3-5:<br>[in download.php on line 39](../blob/master/download.php#L39) ``shell_exec($cmd."/tmp/$file")`` -> ``shell_exec("$cmd+repage /tmp/$file")``
 
 [PHP Scanner Server 1.3-5](http://www.mediafire.com/?ecswc6zyckn2pkz) [[commited](../commit/59e953d8acf0ed6ff098d74da55ee8ef975d192b), [commited](../commit/80c9a5b83f488241dd2d842d6838b0c671cc369c)]
 * Update deprecated code in imgAreaSelect's jquery.min.js (Firefox Nightly told me about the issue)
