@@ -41,7 +41,7 @@ Can be disabled at the top of [index.php](blob/master/index.php#L4)
 * Secure (don't allow unchecked access to the command line)
 * Designed for collaborative projects
 * Email scans directly from the server using your own email account
- + Auto detect email server outgoing port and host name as well as [Thunderbird](https://www.mozilla.org/en-US/thunderbird/)
+ + Auto detect email server settings based on email address domain as well as [Thunderbird](https://www.mozilla.org/en-US/thunderbird/)
 * Upload scans to the Internet ([imgur.com](http://imgur.com))
 * User friendly (you don't need to take a class to use it)
  + Only offers options options compatible with your hardware
@@ -62,7 +62,8 @@ Can be disabled at the top of [index.php](blob/master/index.php#L4)
  + See [README](blob/master/README#L120)
 * Check for updates from the configuration page
  + Requires a Internet connection on the server
- + Will have a auto update notifier option in the future
+* Auto automatically check for updates (as of 1.3-6)
+ + Can be disabled at the top of [index.php](blob/master/index.php#L6)
 * Advertisement free (no ads)
  + Does saying "Scanned with PHP Scanner Server" in emails count as a add? (It is mainly to keep you from getting blamed for lack of fancy formating in the email)
 
