@@ -3,7 +3,7 @@ All release notes are prior to 1.2-9 are in a thread at [ubuntuforums.org](http:
 You are welcome to look through them
 There is also some useful info on the 1st post such as enabling simple scan across your network.
 
-[PHP Scanner Server 1.3-6_dev](../archive/master.tar.gz) (Currently under development: [commit](../commit/6badd8038ea0a3dd383455982014277ab8985228), [commit](../commit/b2c43afb2e02532381da356941fd1a9dcdd10fb4))
+[PHP Scanner Server 1.3-6_dev](../archive/master.tar.gz) (Currently under development: [commit](../commit/6badd8038ea0a3dd383455982014277ab8985228), [commit](../commit/b2c43afb2e02532381da356941fd1a9dcdd10fb4), [commit](../commit/b2c43afb2e02532381da356941fd1a9dcdd10fb4))
 * Auto update checker (can be disabled at the top of index.php)
 * Fix possible error caused by libusb scanners not being plugged in
 * Update Imgur icon
@@ -12,7 +12,6 @@ There is also some useful info on the 1st post such as enabling simple scan acro
  + If you want to patch 1.3-5:<br>[in download.php on line 39](../blob/140e2012c899b75b5ca0c242a3ca652aa4778454/download.php#L39) ``shell_exec($cmd."/tmp/$file")`` -> ``shell_exec("$cmd+repage /tmp/$file")``
 * Email now supports insecure email services
 * Email prefix is now auto-configured
-* The following are not committed yet
 * Drop early implementation of border-radius in the css ( ``-moz-``, ``-webkit-``, and ``-o-``)
  + It has been [supported](http://caniuse.com/border-radius) standard for some time now
 * Drop IE's CSS filter property from imgAreaSelect
