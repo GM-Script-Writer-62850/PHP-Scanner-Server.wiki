@@ -11,8 +11,10 @@ There is also some useful info on the 1st post such as enabling simple scan acro
 * Fix issue with Bulk PDF downloads that results in blank pages in some situations
  + If you want to patch 1.3-5:<br>[in download.php on line 39](../blob/140e2012c899b75b5ca0c242a3ca652aa4778454/download.php#L39) ``shell_exec($cmd."/tmp/$file")`` -> ``shell_exec("$cmd+repage /tmp/$file")``
 * Email now supports insecure email services
-* Email prefix is now autoconfigured
-
+* Email prefix is now auto-configured
+* The following are not committed yet
+* Drop early implementation of border-radius in the css ( ``-moz-``, ``-webkit-``, and ``-o-``)
+ + It has been [supported](http://caniuse.com/border-radius) standard for some time now
 [PHP Scanner Server 1.3-5](http://www.mediafire.com/?ecswc6zyckn2pkz) [[commited](../commit/59e953d8acf0ed6ff098d74da55ee8ef975d192b), [commited](../commit/80c9a5b83f488241dd2d842d6838b0c671cc369c)]
 * Update deprecated code in imgAreaSelect's jquery.min.js (Firefox Nightly told me about the issue)
 * Implement Rotate preview in browsers that support it (IE is not one of them)
