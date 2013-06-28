@@ -17,6 +17,8 @@ There is also some useful info on the 1st post such as enabling simple scan acro
  + It has been [supported](http://caniuse.com/border-radius) standard for some time now
 * Drop IE's CSS filter property from imgAreaSelect
  + IE6 through IE8 are not supported without Chrome Frame
+* Officially drop IE9 support for IE10
+ + I don't keep a windows install, there is no way I am testing IE9 and 10 (not that I have tested anything in IE since 1.2-9)
 
 [PHP Scanner Server 1.3-5](http://www.mediafire.com/?ecswc6zyckn2pkz) [[commited](../commit/59e953d8acf0ed6ff098d74da55ee8ef975d192b), [commited](../commit/80c9a5b83f488241dd2d842d6838b0c671cc369c)]
 * Update deprecated code in imgAreaSelect's jquery.min.js (Firefox Nightly told me about the issue)
