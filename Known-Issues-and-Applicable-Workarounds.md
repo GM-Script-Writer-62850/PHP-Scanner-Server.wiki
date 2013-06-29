@@ -1,3 +1,5 @@
+A 'SANE' issue is a upstream issue, possibly with the driver
+
 1. Some scanners report there size incorrectly (considered a SANE issue IMO)
     Like my ``UMAX 3400 flatbed scanner`` you can edit ``./config/scanners.json`` manually with the correct size in millimeters
 2. Some scanners don't scan the correct area on cropped scans this is a sane or driver bug
