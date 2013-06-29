@@ -19,7 +19,7 @@ There is also some useful info on the 1st post such as enabling simple scan acro
 * Fix possible error caused by libusb scanners not being plugged in
 * Update Imgur icon
 * Replace the 'PDF Operations' on the all scans page with 'Bulk Operations'
- + **Windows 7 can't open a bulk zip download using it's stock software, worked fine using pzip**
+ + **Windows 7 can't open a bulk zip download using it's stock software, worked fine using peazip**
 * Fix issue with Bulk PDF downloads that results in blank pages in some situations
  + If you want to patch 1.3-5:<br>[in download.php on line 39](../blob/140e2012c899b75b5ca0c242a3ca652aa4778454/download.php#L39) ``shell_exec($cmd."/tmp/$file")`` -> ``shell_exec("$cmd+repage /tmp/$file")``
 * Email now supports insecure email services
