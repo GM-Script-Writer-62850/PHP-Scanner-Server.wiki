@@ -14,6 +14,7 @@ There is also some useful info on the 1st post such as enabling simple scan acro
 * Add missing dash in the file name when a copy of the server is downloaded (footer link)
 * Add 'shortcut icon' (favicon) to the print page
 * Rotation previews now work in IE9+
+ + IE9 does not get the animation
 * Open help & support in new tab/window
 * Future proof download.php ability to download the server
 
