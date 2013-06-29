@@ -3,3 +3,4 @@
 2. Some scanners don't scan the correct area on cropped scans this is a sane or driver bug
     Like my old HP Deskjet 2050 when you select a area starting anywhere but the top left the scan area is offset by the distance from the top left
 3. GitHub does not allow empty folders, so you have to create a ``./scans``, ``./config`` and ``./config/parallel`` folder if you clone the git repo, the copies on the [Downloads](./Downloads) page does not have this issue
+4. Windows 7 think bulk downloads (zip format) are corrupt, they opened just fine in peazip
