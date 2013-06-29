@@ -1,5 +1,5 @@
 Everything you need for installing this is on the [code page](./), but there is a easy installer on the [downloads page](./wiki/Downloads)
-I know you would like to see how it looks before installing so there are [screenshots](/downloads/GM-Script-Writer-62850/PHP-Scanner-Server/Screenshots.tar.gz) available on the [download page](../Downloads) (they are a bit old, there are more features now)
+I know you would like to see how it looks before installing so there are [screenshots](/downloads/GM-Script-Writer-62850/PHP-Scanner-Server/Screenshots.tar.gz) available on the [download page](.wiki/Downloads) (they are a bit old, there are more features now)
 
 
 ### Project Goals:
