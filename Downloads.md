@@ -5,6 +5,8 @@
 
 You can view the changes in the [Change Log](./Change-Log)
 
+189.18KB [PHP-Scanner-Server-1.3-6.tar.bz2](http://www.mediafire.com/?d10l4vl5kl20zkq) - Version 1.3-6 of PHP Server Scanner
+
 186.77KB [PHP-Scanner-Server-1.3-5.tar.bz2](http://www.mediafire.com/?ecswc6zyckn2pkz) - Version 1.3-5 of PHP Server Scanner
 
 185.83KB [PHP-Scanner-Server-1.3-4.tar.bz2](http://www.mediafire.com/?yiue5da8qq91d5v) - Version 1.3-4 of PHP Server Scanner
