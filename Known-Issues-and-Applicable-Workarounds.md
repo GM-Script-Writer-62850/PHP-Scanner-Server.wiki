@@ -1,7 +1,8 @@
-1. Some scanners report there size incorrectly (considered a sane issue IMO)
-    Like my ``UMAX 3400 flatbed scanner`` you can edit ``./config/scanners.json`` manually with the correct size in millimeters 
+1. Some scanners report there size incorrectly (considered a SANE issue IMO)
+    Like my ``UMAX 3400 flatbed scanner`` you can edit ``./config/scanners.json`` manually with the correct size in millimeters
 2. Some scanners don't scan the correct area on cropped scans this is a sane or driver bug
     Like my old HP Deskjet 2050 when you select a area starting anywhere but the top left the scan area is offset by the distance from the top left
 3. GitHub does not allow empty folders, so you have to create a ``./scans``, ``./config`` and ``./config/parallel`` folder if you clone the git repo, the copies on the [Downloads](./Downloads) page does not have this issue
  + As of version 1.3-3 it will try to create them if they don't exist and tell you to do it on failure
 4. Windows 7 thinks bulk downloads (zip format) are corrupt, they opened just fine in peazip
+5. In the event that when you start a scan that does not begin at the top left corner of the bay some scanners will not scan the correct area, they get the size right but the location wrong (This is a SANE issue)
