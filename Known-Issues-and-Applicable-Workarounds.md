@@ -4,4 +4,4 @@
     Like my old HP Deskjet 2050 when you select a area starting anywhere but the top left the scan area is offset by the distance from the top left
 3. GitHub does not allow empty folders, so you have to create a ``./scans``, ``./config`` and ``./config/parallel`` folder if you clone the git repo, the copies on the [Downloads](./Downloads) page does not have this issue
  + As of version 1.3-3 it will try to create them if they don't exist and tell you to do it on failure
-4. Windows 7 think bulk downloads (zip format) are corrupt, they opened just fine in peazip
+4. Windows 7 thinks bulk downloads (zip format) are corrupt, they opened just fine in peazip
