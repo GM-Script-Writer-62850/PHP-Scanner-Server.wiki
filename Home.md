@@ -25,11 +25,11 @@ I know you would like to see how it looks before installing so there are [screen
  + Both images and text files
  + Image Contrast
  + Image Brightness
- + Rotate images
+ + Rotate images (with live preview in non-IE browsers)
  + Scale images (make them bigger/smaller)
  + Crop images (using [imgAreaSelect](http://odyniec.net/projects/imgareaselect/) for the UI)
  + Change the color mode [Line Art (black and white no gray), Grayscale, and color]
-* Download PDF copies of images
+* Download PDF copies of image/text files
  + Both single page and multi page
 * Download a zip file of scans (useful for some phones)
 * Diagnostic features (Error handling/debug info)
@@ -39,6 +39,8 @@ Can be disabled at the top of [index.php](blob/master/index.php#L4)
 * Warn about low disk space
  + Defined on at the top of [index.php](blob/master/index.php#L3)
 * Secure (don't allow unchecked access to the command line)
+ + Even if there was a security hole the system permissions should prevent damage
+ + No back doors
 * Designed for collaborative projects
 * Email scans directly from the server using your own email account
  + Auto detect email server settings based on email address domain as well as [Thunderbird](https://www.mozilla.org/en-US/thunderbird/)
@@ -54,6 +56,7 @@ Can be disabled at the top of [index.php](blob/master/index.php#L4)
  + Supports networked scanners also
 * Able to auto delete old scans
  + Not enabled by default
+ + Old is defined at the top of [cleaner.php](blob/master/cleaner.php#L2)
 * Simulate scanners for development
  + Option at the top of [index.php](blob/master/index.php#L5)
 * Print scans
