@@ -3,7 +3,7 @@ All release notes are prior to 1.2-9 are in a thread at [ubuntuforums.org](http:
 You are welcome to look through them
 There is also some useful info on the 1st post such as enabling simple scan across your network.
 
-[PHP Scanner Server 1.3-7_dev](../archive/master.tar.gz) ([commit](../commit/de0346b2742bb9367090fd5cd6f609277824c967))
+[PHP Scanner Server 1.3-7_dev](../archive/master.tar.gz) ([commit](../commit/de0346b2742bb9367090fd5cd6f609277824c967), [commit](../commit/70e0a7e6f411f5272c8a079c703599f23289423c))
 * Enable Chrome Frame for all versions of IE
  + IE 10 has dropped those IE tags that went inside of comments
 * Inform end user of the CSS Column bug (unless they are using firefox where it works)
