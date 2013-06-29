@@ -2,8 +2,9 @@ When I release new versions I will put there release notes here.
 All release notes are prior to 1.2-9 are in a thread at [ubuntuforums.org](http://ubuntuforums.org/showthread.php?p=11752538#post11752538).
 You are welcome to look through them
 There is also some useful info on the 1st post such as enabling simple scan across your network.
+<!--[PHP Scanner Server 1.3-7_dev](../archive/master.tar.gz)-->
 
-[PHP Scanner Server 1.3-6](../archive/master.tar.gz) ([commit](../commit/6badd8038ea0a3dd383455982014277ab8985228), [commit](../commit/b2c43afb2e02532381da356941fd1a9dcdd10fb4), [commit](../commit/b2c43afb2e02532381da356941fd1a9dcdd10fb4), [commit](../commit/e57494c09003540899a7566c7bf19cd1f1f20eaf), [commit](../commit/dfd9a80da62677f7bafe7b2e058f35bb1eebe055), [commit](../commit/87cccef5d77146d268cd75f452883b11d5cf9ac8), [commit](../commit/9d1b756d2208003b966d8dc07ea6f6205a4782c6), [commit](../commit/f5f2a5cf005ea4aac21be445ca9b55a1987f9282))
+[PHP Scanner Server 1.3-6](http://www.mediafire.com/?d10l4vl5kl20zkq) ([commit](../commit/6badd8038ea0a3dd383455982014277ab8985228), [commit](../commit/b2c43afb2e02532381da356941fd1a9dcdd10fb4), [commit](../commit/b2c43afb2e02532381da356941fd1a9dcdd10fb4), [commit](../commit/e57494c09003540899a7566c7bf19cd1f1f20eaf), [commit](../commit/dfd9a80da62677f7bafe7b2e058f35bb1eebe055), [commit](../commit/87cccef5d77146d268cd75f452883b11d5cf9ac8), [commit](../commit/9d1b756d2208003b966d8dc07ea6f6205a4782c6), [commit](../commit/f5f2a5cf005ea4aac21be445ca9b55a1987f9282))
 * Auto update checker (can be disabled at the top of [index.php](../blob/master/index.php#L6))
 * Fix possible error caused by libusb scanners not being plugged in
 * Update Imgur icon
