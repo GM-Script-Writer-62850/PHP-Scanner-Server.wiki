@@ -3,14 +3,14 @@ All release notes are prior to 1.2-9 are in a thread at [ubuntuforums.org](http:
 You are welcome to look through them
 There is also some useful info on the 1st post such as enabling simple scan across your network.
 
-[PHP Scanner Server 1.3-7_dev](../archive/master.tar.gz) ([commit](../commit/de0346b2742bb9367090fd5cd6f609277824c967), [commit](../commit/70e0a7e6f411f5272c8a079c703599f23289423c))
+[PHP Scanner Server 1.3-7_dev](../archive/master.tar.gz) ([commit](../commit/de0346b2742bb9367090fd5cd6f609277824c967), [commit](../commit/70e0a7e6f411f5272c8a079c703599f23289423c), [commit](../commit/2dddf541da79405dbb8e350e7d246fa93aee1975))
 * Enable Chrome Frame for all versions of IE
  + IE 10 has dropped those IE tags that went inside of comments
-* Inform end user of the CSS Column bug (unless they are using firefox where it works)
+* Inform end user of the CSS Column bug (unless they are using Firefox where it works)
  + Provide option to toggle columns
  + Not offered in browsers that don't support CSS3 columns
- + Drop code to put tooltips at the top of scan images on the all scans page in chrome
- + Point out that they work if firefox
+ + Drop code to put tool-tips at the top of scan images on the all scans page in chrome
+ + Point out that they work if Firefox
 * Add missing dash in the file name when a copy of the server is downloaded (footer link)
 * Add 'shortcut icon' (favicon) to the print page
 * Rotation previews now work in IE9+
@@ -43,7 +43,7 @@ There is also some useful info on the 1st post such as enabling simple scan acro
  + Demo: http://iv-calc.99k.org/CSS3_COLUMN_DEMO/
 * Spelling fixes
 
-[PHP Scanner Server 1.3-5](http://www.mediafire.com/?ecswc6zyckn2pkz) [[commited](../commit/59e953d8acf0ed6ff098d74da55ee8ef975d192b), [commited](../commit/80c9a5b83f488241dd2d842d6838b0c671cc369c)]
+[PHP Scanner Server 1.3-5](http://www.mediafire.com/?ecswc6zyckn2pkz) [[committed](../commit/59e953d8acf0ed6ff098d74da55ee8ef975d192b), [committed](../commit/80c9a5b83f488241dd2d842d6838b0c671cc369c)]
 * Update deprecated code in imgAreaSelect's jquery.min.js (Firefox Nightly told me about the issue)
 * Implement Rotate preview in browsers that support it (IE is not one of them)
  + Crop is applied before rotate, rotate is disabled onscreen while slowing the rotation preview
@@ -56,7 +56,7 @@ There is also some useful info on the 1st post such as enabling simple scan acro
 * Fix issue with duplex/ADF scanning caused by stupidity (mine for the record)
 * Prevent user from scanning a region without a preview of the scanner bay
 
-[PHP Scanner Server 1.3-4](http://www.mediafire.com/?yiue5da8qq91d5v) [[commited](../commit/ad68035d923c185b88864a9467eebbc62ccfd3b8)]
+[PHP Scanner Server 1.3-4](http://www.mediafire.com/?yiue5da8qq91d5v) [[committed](../commit/ad68035d923c185b88864a9467eebbc62ccfd3b8)]
 * Grammar fix on the 'Scanner List' page ``"The $SOURCE supports"`` -> ``"The '$SOURCE' source supports"``
  + ``$SOURCE`` can be ADF, Flatbed, Normal, Auto, Transparency, Negative, etc.
 * Different scanner sources can have different values for mode, width, and height (even on the same physical bay @.@)
@@ -74,18 +74,18 @@ There is also some useful info on the 1st post such as enabling simple scan acro
 * Fix various spelling errors
 
 [PHP Scanner Server 1.3-3](http://www.mediafire.com/?b8m118olo11r4az)
-* Fix 1st box header on the 'Access Enabler' page [[Commited](../commit/8e96b3f0dc0ce5e23dd3f434d6694f53b4bd31d4#inc/enabler.php)]
-* Make sure required directories exist, if not attempt to create and inform user of issue if needed [[Commited](../commit/2be3efc762e3cb4dea27745a14911f7c22698969#index.php)]
-* Add confirm prompt to delete scanner setting [[Commited](../commit/5b758e3548b9880cc4f3cdefd1a509d61ea7a5e1#diff-0)]
-* Fix issue with loading saved settings caused by adding the source menu [[Commited](../commit/5b758e3548b9880cc4f3cdefd1a509d61ea7a5e1#diff-2)]
+* Fix 1st box header on the 'Access Enabler' page [[Committed](../commit/8e96b3f0dc0ce5e23dd3f434d6694f53b4bd31d4#inc/enabler.php)]
+* Make sure required directories exist, if not attempt to create and inform user of issue if needed [[Committed](../commit/2be3efc762e3cb4dea27745a14911f7c22698969#index.php)]
+* Add confirm prompt to delete scanner setting [[Committed](../commit/5b758e3548b9880cc4f3cdefd1a509d61ea7a5e1#diff-0)]
+* Fix issue with loading saved settings caused by adding the source menu [[Committed](../commit/5b758e3548b9880cc4f3cdefd1a509d61ea7a5e1#diff-2)]
  + Also includes a edit that changed the variable name so something more logical
-* Fix issue deleting scanner settings with a ``&`` in the file name [[Commited](../commit/5b758e3548b9880cc4f3cdefd1a509d61ea7a5e1#diff-0)]
-* Don't use [eval](http://www.w3schools.com/jsref/jsref_eval.asp) to load saved settings [[Commited](../commit/5b758e3548b9880cc4f3cdefd1a509d61ea7a5e1#diff-1)]
-* Add update checker to the 'Configure' page [[Commited](../commit/140e2012c899b75b5ca0c242a3ca652aa4778454)]
-* Workaround for libusb based scanners using a non-static device paths [[Commited](../commit/284b33b89826a73d9d5b03548fa5f47042e4fe52#diff-1)]
-* Allow user to view help data for each scanner source from the 'Device List' page [[Commited](../commit/be336f5d8878ef6029be1940ed9032339f97408a)]
-* Fix missing scanner resolutions (DPI) values due to variation caused by having a Flatbed and ADF scanner on the same hardware [[Commited](../commit/131f8cbcf770e8d5120a2355b0e8489dd2375fd1)]
-* Add Duplex support (Double sided scanning) [[Commited](../commit/be336f5d8878ef6029be1940ed9032339f97408a)]
+* Fix issue deleting scanner settings with a ``&`` in the file name [[Committed](../commit/5b758e3548b9880cc4f3cdefd1a509d61ea7a5e1#diff-0)]
+* Don't use [eval](http://www.w3schools.com/jsref/jsref_eval.asp) to load saved settings [[Committed](../commit/5b758e3548b9880cc4f3cdefd1a509d61ea7a5e1#diff-1)]
+* Add update checker to the 'Configure' page [[Committed](../commit/140e2012c899b75b5ca0c242a3ca652aa4778454)]
+* Workaround for libusb based scanners using a non-static device paths [[Committed](../commit/284b33b89826a73d9d5b03548fa5f47042e4fe52#diff-1)]
+* Allow user to view help data for each scanner source from the 'Device List' page [[Committed](../commit/be336f5d8878ef6029be1940ed9032339f97408a)]
+* Fix missing scanner resolutions (DPI) values due to variation caused by having a Flatbed and ADF scanner on the same hardware [[Committed](../commit/131f8cbcf770e8d5120a2355b0e8489dd2375fd1)]
+* Add Duplex support (Double sided scanning) [[Committed](../commit/be336f5d8878ef6029be1940ed9032339f97408a)]
 
 [PHP Scanner Server 1.3-2](http://www.mediafire.com/?j9rajg557xg8px5)
 * Fix bug that occurs if the number of configured scanners changes (affected users currently on the scanner page during the change)
