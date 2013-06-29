@@ -4,7 +4,6 @@ You are welcome to look through them
 There is also some useful info on the 1st post such as enabling simple scan across your network.
 
 [PHP Scanner Server 1.3-6_dev](../archive/master.tar.gz) (Currently under development: [commit](../commit/6badd8038ea0a3dd383455982014277ab8985228), [commit](../commit/b2c43afb2e02532381da356941fd1a9dcdd10fb4), [commit](../commit/b2c43afb2e02532381da356941fd1a9dcdd10fb4) [commit](../commit/e57494c09003540899a7566c7bf19cd1f1f20eaf))
-* **Not all of these have been committed**
 * Auto update checker (can be disabled at the top of [index.php](../blob/master/index.php#L6))
 * Fix possible error caused by libusb scanners not being plugged in
 * Update Imgur icon
@@ -24,6 +23,7 @@ There is also some useful info on the 1st post such as enabling simple scan acro
  + Also made tool tips work in browsers that don't support rgba like IE8
  + Without chrome frameIE8 is works better than it did before
 * Use CSS black magic and invented the inverted border radius
+* Bring back my long lost ``.htaccess`` file
 
 [PHP Scanner Server 1.3-5](http://www.mediafire.com/?ecswc6zyckn2pkz) [[commited](../commit/59e953d8acf0ed6ff098d74da55ee8ef975d192b), [commited](../commit/80c9a5b83f488241dd2d842d6838b0c671cc369c)]
 * Update deprecated code in imgAreaSelect's jquery.min.js (Firefox Nightly told me about the issue)
