@@ -22,8 +22,8 @@ There is also some useful info on the 1st post such as enabling simple scan acro
  + 200% is not right it acts closer to what 110% should be
 * Fix IE bugs, now IE8 will tell you X feature can't be used when you try to
  + Also made tool tips work in browsers that don't support rgba like IE8
- + IE8 is works better now even without chrome frame
-* Use black magic and invent the inverted css border radius
+ + Without chrome frameIE8 is works better than it did before
+* Use CSS black magic and invented the inverted border radius
 
 [PHP Scanner Server 1.3-5](http://www.mediafire.com/?ecswc6zyckn2pkz) [[commited](../commit/59e953d8acf0ed6ff098d74da55ee8ef975d192b), [commited](../commit/80c9a5b83f488241dd2d842d6838b0c671cc369c)]
 * Update deprecated code in imgAreaSelect's jquery.min.js (Firefox Nightly told me about the issue)
