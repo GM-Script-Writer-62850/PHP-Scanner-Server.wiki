@@ -19,12 +19,14 @@ There is also some useful info on the 1st post such as enabling simple scan acro
  + IE6 through IE8 are not supported without Chrome Frame
 * Officially drop IE9 support for IE10
  + I don't keep a windows install, there is no way I am testing IE9 and 10 (not that I have tested anything in IE since 1.2-9)
+ + IE9 will still work in this release, just unofficially
 * Disable Brightness and Contrast previews (Illogical max %, it is literally over 9000)
  + 0% works as expected
  + 100% works as expected
  + 200% is not right it acts closer to what 110% should be
 * Fix IE bugs, now IE8 will tell you X feature can't be used when you try to
  + Also made tool tips work in browsers that don't support rgba like IE8
+ + IE8 is works better now even without chrome frame
 
 [PHP Scanner Server 1.3-5](http://www.mediafire.com/?ecswc6zyckn2pkz) [[commited](../commit/59e953d8acf0ed6ff098d74da55ee8ef975d192b), [commited](../commit/80c9a5b83f488241dd2d842d6838b0c671cc369c)]
 * Update deprecated code in imgAreaSelect's jquery.min.js (Firefox Nightly told me about the issue)
