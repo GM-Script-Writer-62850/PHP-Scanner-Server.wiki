@@ -60,6 +60,7 @@ Can be disabled at the top of [index.php](blob/master/index.php#L4)
  + Requires client have a configured printer
 * Supports most browsers
  + See [README](blob/master/README#L120)
+ + IE 8 is supported well enough to tell you why it can't do something when you try to, assuming it can't.<br>Most stuff does work in IE 8 it just looks like crap
 * Check for updates from the configuration page
  + Requires a Internet connection on the server
 * Auto automatically check for updates (as of 1.3-6)
