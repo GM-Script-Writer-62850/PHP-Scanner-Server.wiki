@@ -9,17 +9,13 @@ There is also some useful info on the 1st post such as enabling simple scan acro
 * Fix possible error caused by libusb scanners not being plugged in
 * Update Imgur icon
 * Replace the 'PDF Operations' on the all scans page with 'Bulk Operations'
+ + **Windows 7 can't open a bulk zip download using it's stock software, worked fine using pzip**
 * Fix issue with Bulk PDF downloads that results in blank pages in some situations
  + If you want to patch 1.3-5:<br>[in download.php on line 39](../blob/140e2012c899b75b5ca0c242a3ca652aa4778454/download.php#L39) ``shell_exec($cmd."/tmp/$file")`` -> ``shell_exec("$cmd+repage /tmp/$file")``
 * Email now supports insecure email services
 * Email prefix is now auto-configured
 * Drop early implementation of border-radius in the css ( ``-moz-``, ``-webkit-``, and ``-o-``)
  + It has been [supported](http://caniuse.com/border-radius) standard for some time now
-* Drop IE's CSS filter property from imgAreaSelect
- + IE6 through IE8 are not supported without Chrome Frame
-* Officially drop IE9 support for IE10
- + I don't keep a windows install, there is no way I am testing IE9 and 10 (not that I have tested anything in IE since 1.2-9)
- + IE9 will still work in this release, just unofficially
 * Disable Brightness and Contrast previews (Illogical max %, it is literally over 9000)
  + 0% works as expected
  + 100% works as expected
@@ -27,6 +23,7 @@ There is also some useful info on the 1st post such as enabling simple scan acro
 * Fix IE bugs, now IE8 will tell you X feature can't be used when you try to
  + Also made tool tips work in browsers that don't support rgba like IE8
  + IE8 is works better now even without chrome frame
+* Use black magic and invent the inverted css border radius
 
 [PHP Scanner Server 1.3-5](http://www.mediafire.com/?ecswc6zyckn2pkz) [[commited](../commit/59e953d8acf0ed6ff098d74da55ee8ef975d192b), [commited](../commit/80c9a5b83f488241dd2d842d6838b0c671cc369c)]
 * Update deprecated code in imgAreaSelect's jquery.min.js (Firefox Nightly told me about the issue)
