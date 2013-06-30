@@ -1,4 +1,4 @@
-**Easy Updater on the [Downloads](./Downloads) page**
+**Easy Updater on the [Downloads](./Downloads) page**<br/>
 To install updates you need to know where the data was installed to
 This is usually 1 of 3 places
 * ``/var/www`` (Manual install)
