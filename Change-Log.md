@@ -6,7 +6,7 @@ There is also some useful info on the 1st post such as enabling simple scan acro
 
 [PHP Scanner Server 1.3-7_dev](../archive/master.tar.gz) ([commit](../commit/de0346b2742bb9367090fd5cd6f609277824c967), [commit](../commit/70e0a7e6f411f5272c8a079c703599f23289423c), [commit](../commit/2dddf541da79405dbb8e350e7d246fa93aee1975))
 * Enable Chrome Frame for all versions of IE
- + IE 10 has dropped those IE tags that went inside of comments
+ + IE 10 has dropped those IE tags that went inside of comments, so it excluded IE10+
 * Inform end user of the CSS Column bug (unless they are using Firefox where it works)
  + Provide option to toggle columns
  + Not offered in browsers that don't support CSS3 columns
