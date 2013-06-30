@@ -8,7 +8,7 @@
 ### Downloads
 You can view the changes in the [Change Log](./Change-Log)
 
-???.??KB [PHP-Scanner-Server_NEXT](../archive/master.tar.gz) - Latest copy, upcoming release (I try not to upload broken code, but I make no promises)<br>Not for use with auto installers, if you want to easy install this use the <i>install_git_version.zip</i> link at the top and you will not need this file
+???.??KB [PHP-Scanner-Server_NEXT.tar.gz](../archive/master.tar.gz) - Latest copy, upcoming release (I try not to upload broken code, but I make no promises)<br>Not for use with auto installers, if you want to easy install this use the <i>install_git_version.zip</i> link at the top and you will not need this file
 
 189.18KB [PHP-Scanner-Server-1.3-6.tar.bz2](http://www.mediafire.com/?d10l4vl5kl20zkq) - Version 1.3-6 of PHP Server Scanner
 
