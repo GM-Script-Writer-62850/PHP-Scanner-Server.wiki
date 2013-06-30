@@ -10,7 +10,7 @@ You will need to be root to install updates on a typical installation<br/>
 I will refer to your installed location as ``./``<br/>
 If you run ``cd ./`` ``./`` will actually become install location<br/>
 You can delete everything in ``./`` except ``scans`` and ``config``<br/>
-* It may be necessary to rescan for scanners on the config page after installing updates, depending on the upgrade
+* **It may be necessary to rescan for scanners on the config page after installing updates, depending on the upgrade**
 
 To delete the stuff in ``./`` 1st run ``ls -1A ./`` to get a list of what what files are present
 For every line you see except ``scans`` and ``config`` run ``rm -rf ./$listItem`` where ``$listItem`` is the line in the output of the previous command<br/>
