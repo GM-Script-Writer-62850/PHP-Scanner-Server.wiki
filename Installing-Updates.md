@@ -4,6 +4,7 @@ This is usually 1 of 3 places
 * ``/var/www`` (Manual install)
 * ``/home/www-data/php-scanner`` (easy installer)
 * ``/home/www-data/PHP-Scanner-Server`` (git easy installer)
+
 The [debug console](http://i.imgur.com/UcVyF5k.png) will tell you where it is for sure
 You will need to be root to install updates on a typical installation
 I will refer to your installed location as ``./``
