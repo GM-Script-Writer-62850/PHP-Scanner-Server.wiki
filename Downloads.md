@@ -1,4 +1,4 @@
-0.99KB [updater.zip](http://www.mediafire.com/?yc8vkehxc3mw8me) - Run this bash script to update a existing install of PHP Scanner Server<br/>
+0.99KB [updater.zip](http://www.mediafire.com/?nxlbb7nz5746q5u) - Run this bash script to update a existing install of PHP Scanner Server<br/>
 1.43KB [install_git_version.zip](http://www.mediafire.com/?n39eehbim3k73gy) - Run this bash script via terminal to install the latest version of PHP-Server-Scanner (<b>Includes dev version</b>)<br/>
 1.00KB [install.zip](http://www.mediafire.com/?ctdbn9xbnrlbiox) - Run this bash script via terminal to install PHP-Server-Scanner (Version >= 3.1-1) on *ubuntu (for the lazy)<br/>
 <s>1.00KB [install.zip](/downloads/GM-Script-Writer-62850/PHP-Scanner-Server/install.zip) - Run this bash script via terminal to install PHP-Server-Scanner (Version < 3.1-1) on *ubuntu (for the lazy)</s>
