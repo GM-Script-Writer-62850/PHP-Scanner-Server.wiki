@@ -1,11 +1,14 @@
+### Easy Installers
 0.99KB [updater.zip](http://www.mediafire.com/?nxlbb7nz5746q5u) - Run this bash script to update a existing install of PHP Scanner Server<br/>
 1.43KB [install_git_version.zip](http://www.mediafire.com/?n39eehbim3k73gy) - Run this bash script via terminal to install the latest version of PHP-Server-Scanner (<b>Includes dev version</b>)<br/>
 1.00KB [install.zip](http://www.mediafire.com/?ctdbn9xbnrlbiox) - Run this bash script via terminal to install PHP-Server-Scanner (Version >= 3.1-1) on *ubuntu (for the lazy)<br/>
 1.00KB [install.zip](/downloads/GM-Script-Writer-62850/PHP-Scanner-Server/install.zip) - Run this bash script via terminal to install PHP-Server-Scanner (Version < 3.1-1) on *ubuntu (for the lazy)
-
+### Screenshots
 2.80MB [Screenshots.tar.gz](/downloads/GM-Script-Writer-62850/PHP-Scanner-Server/Screenshots.tar.gz) - Screenshots of the PHP Scanner Server ([View @ imgur.com](http://imgur.com/a/JyqUQ#0))
-
+### Downloads
 You can view the changes in the [Change Log](./Change-Log)
+
+???.??KB [PHP-Scanner-Server_NEXT](../archive/master.tar.gz) - Latest copy, upcoming release (I try not to upload broken code, but I make no promises; Anything can happen)<br>Not for use with auto installers, if you want to easy install this use the <i>install_git_version.zip</i> link at the top and you will not need this file
 
 189.18KB [PHP-Scanner-Server-1.3-6.tar.bz2](http://www.mediafire.com/?d10l4vl5kl20zkq) - Version 1.3-6 of PHP Server Scanner
 
