@@ -26,3 +26,5 @@ You can view the changes in the [Change Log](./Change-Log)
 166.00KB [PHP-Server-Scanner-1.2-8.tar.bz2](/downloads/GM-Script-Writer-62850/PHP-Scanner-Server/PHP-Server-Scanner-1.2-8.tar.bz2) - Version 1.2-8 of PHP Server Scanner
 
 [Older Versions](http://ubuntuforums.org/showthread.php?t=1519201) are attached to post in that thread
+
+[Old download page](https://github.com/GM-Script-Writer-62850/PHP-Scanner-Server/downloads) - it has a download count of the old versions
