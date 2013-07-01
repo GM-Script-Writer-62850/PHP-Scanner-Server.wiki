@@ -22,7 +22,8 @@ I know you would like to see how it looks before installing so there are [screen
 * Document Feeder scanning (given hardware supports it)
 * Double sided scanning (given hardware supports it)
 * Optional Login system
- + enable on line 7 of [index.php](blob/master/index.php#L7)
+ + Enable on line 7 of [index.php](blob/master/index.php#L7)
+ + Allows any name/password without restriction
 * Edit scans
  + Both images and text files
  + Image Contrast
