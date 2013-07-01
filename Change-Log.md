@@ -25,10 +25,9 @@ There is also some useful info on the 1st post such as enabling simple scan acro
 * Add links to the wiki to the release notes page
 * Redo ``download.php``, that thing was a mess
 * Add a redirect for /favicon.ico via .htaccess
- + To make it work run: (``php-scanner`` could be ``default`` or ``PHP-Scanner-Server`` at the end of line 2)<br/>
+ + To make it work run:
 ```
 sudo ln -s ../mods-available/rewrite.load /etc/apache2/mods-enabled/
-<!--sudo sed 's/AllowOverride None/AllowOverride All/' -i /etc/apache2/sites-available/php-scanner-->
 sudo service apache2 restart
 ```
 
