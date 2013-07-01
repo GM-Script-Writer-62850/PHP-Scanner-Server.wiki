@@ -6,7 +6,7 @@ I know you would like to see how it looks before installing so there are [screen
 * Provide me with a through learning experience with PHP (I would say that was accomplished, but you be the judge)
 * Provide a full featured open source web based scanner suitable for use in a professional use environment
  + Obviously that allows you to scan from your smart phone
- + Would this require a fancy user name and login system? (may add this for version 2.0 or 3.0)
+ + Would this require a fancy user name and login system
 * Provide a equivalent to or better service than any desktop GUI software for scanning
  + Flatbed scanning in batch mode with prompt to continue is not feasible as far I am aware
 * Include basic to moderate image editing for scans
@@ -21,6 +21,8 @@ I know you would like to see how it looks before installing so there are [screen
 * Flatbed Scanning
 * Document Feeder scanning (given hardware supports it)
 * Double sided scanning (given hardware supports it)
+* Optional Login system
+ + enable on line 7 of [index.php](blob/master/index.php#L7)
 * Edit scans
  + Both images and text files
  + Image Contrast
