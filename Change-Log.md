@@ -32,6 +32,8 @@ There is also some useful info on the 1st post such as enabling simple scan acro
 sudo ln -s ../mods-available/rewrite.load /etc/apache2/mods-enabled/
 sudo service apache2 restart
 ```
+* Fixed error in bulk zip downloads
+ + Turns out that is what made Windows 7 call the file invalid
 
 
 [PHP Scanner Server 1.3-6](http://www.mediafire.com/?d10l4vl5kl20zkq) ([commit](../commit/6badd8038ea0a3dd383455982014277ab8985228), [commit](../commit/b2c43afb2e02532381da356941fd1a9dcdd10fb4), [commit](../commit/b2c43afb2e02532381da356941fd1a9dcdd10fb4), [commit](../commit/e57494c09003540899a7566c7bf19cd1f1f20eaf), [commit](../commit/dfd9a80da62677f7bafe7b2e058f35bb1eebe055), [commit](../commit/87cccef5d77146d268cd75f452883b11d5cf9ac8), [commit](../commit/9d1b756d2208003b966d8dc07ea6f6205a4782c6), [commit](../commit/f5f2a5cf005ea4aac21be445ca9b55a1987f9282))
