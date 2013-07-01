@@ -28,10 +28,9 @@ There is also some useful info on the 1st post such as enabling simple scan acro
  + To make it work run: (``php-scanner`` could be ``default`` or ``PHP-Scanner-Server`` at the end of line 2)<br/>
 ```
 sudo ln -s ../mods-available/rewrite.load /etc/apache2/mods-enabled/
-sudo sed 's/AllowOverride None/AllowOverride All/' -i /etc/apache2/sites-available/php-scanner
+<!--sudo sed 's/AllowOverride None/AllowOverride All/' -i /etc/apache2/sites-available/php-scanner-->
 sudo service apache2 restart
 ```
-Line 2 may not be needed, if it turn out it is needed for you don't forget to run line 3 again
 
 
 [PHP Scanner Server 1.3-6](http://www.mediafire.com/?d10l4vl5kl20zkq) ([commit](../commit/6badd8038ea0a3dd383455982014277ab8985228), [commit](../commit/b2c43afb2e02532381da356941fd1a9dcdd10fb4), [commit](../commit/b2c43afb2e02532381da356941fd1a9dcdd10fb4), [commit](../commit/e57494c09003540899a7566c7bf19cd1f1f20eaf), [commit](../commit/dfd9a80da62677f7bafe7b2e058f35bb1eebe055), [commit](../commit/87cccef5d77146d268cd75f452883b11d5cf9ac8), [commit](../commit/9d1b756d2208003b966d8dc07ea6f6205a4782c6), [commit](../commit/f5f2a5cf005ea4aac21be445ca9b55a1987f9282))
