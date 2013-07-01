@@ -4,7 +4,7 @@ You are welcome to look through them.<br/>
 There is also some useful info on the 1st post such as enabling simple scan across your network.<br/>
 **Easy to use installers and a updater are on the [Downloads](./Downloads) page**
 
-[PHP Scanner Server 1.3-7_dev](../archive/master.tar.gz) ([commit](../commit/de0346b2742bb9367090fd5cd6f609277824c967), [commit](../commit/70e0a7e6f411f5272c8a079c703599f23289423c), [commit](../commit/2dddf541da79405dbb8e350e7d246fa93aee1975), [commit](../commit/56ee5c774f63e499d50643dac24419ecd09a62c7))
+[PHP Scanner Server 1.3-7_dev](../archive/master.tar.gz) ([commit](../commit/de0346b2742bb9367090fd5cd6f609277824c967), [commit](../commit/70e0a7e6f411f5272c8a079c703599f23289423c), [commit](../commit/2dddf541da79405dbb8e350e7d246fa93aee1975), [commit](../commit/56ee5c774f63e499d50643dac24419ecd09a62c7), [commit](../commit/6717eb0b1c5827fd1555130c95050676dad3c9fa))
 * Enable Chrome Frame for all versions of IE
  + IE 10 has dropped those IE tags that went inside of comments, so it excluded IE10+
 * Inform end user of the CSS Column bug (unless they are using Firefox where it works)
@@ -35,7 +35,13 @@ sudo service apache2 restart
 * Fixed error in bulk zip downloads
  + Turns out that is what made Windows 7 call the file invalid
 * Add basic login page
- + Enable on line 7 of index.php
+ + Enable on line 7 of [index.php](../blob/master/index.php#L7)
+ + No IE8 support at all
+ + Stores passwords in a secure manner (md5sums)
+ + Secure network transfer of passwords (Requires using https, not that I know how to enable that)
+ + Will not stop a 'geek' from getting to the scanner, but it will stop the average computer user in the US
+ + Session expires after 24hours (there is no logout button/link, just delete the cookie)
+ + No email address required, just a name and password
 * Redo the save settings back-end (which fixed a bug)
 
 
