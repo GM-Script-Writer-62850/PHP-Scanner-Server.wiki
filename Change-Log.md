@@ -34,7 +34,7 @@ sudo service apache2 restart
 ```
 * Fixed error in bulk zip downloads
  + Turns out that is what made Windows 7 call the file invalid
-* Add basic login page
+* Add [basic login page](http://www.zimagez.com/zimage/screenshot-07012013-090138pm.php)
  + Enable on line 7 of [index.php](../blob/master/index.php#L7)
  + No IE8 support at all
  + Stores passwords in a secure manner (md5sums)
