@@ -4,7 +4,7 @@ You are welcome to look through them.<br/>
 There is also some useful info on the 1st post such as enabling simple scan across your network.<br/>
 **Easy to use installers and a updater are on the [Downloads](./Downloads) page**
 
-[PHP Scanner Server 1.3-7_dev](../archive/master.tar.gz) ([commit](../commit/de0346b2742bb9367090fd5cd6f609277824c967), [commit](../commit/70e0a7e6f411f5272c8a079c703599f23289423c), [commit](../commit/2dddf541da79405dbb8e350e7d246fa93aee1975), [commit](../commit/56ee5c774f63e499d50643dac24419ecd09a62c7), [commit](../commit/6717eb0b1c5827fd1555130c95050676dad3c9fa), [commit](../commit/328990da1d6ea29355be596c08fcdae2f10e8384))
+[PHP Scanner Server 1.3-7_dev](../archive/master.tar.gz) ([commit](../commit/de0346b2742bb9367090fd5cd6f609277824c967), [commit](../commit/70e0a7e6f411f5272c8a079c703599f23289423c), [commit](../commit/2dddf541da79405dbb8e350e7d246fa93aee1975), [commit](../commit/56ee5c774f63e499d50643dac24419ecd09a62c7), [commit](../commit/6717eb0b1c5827fd1555130c95050676dad3c9fa), [commit](../commit/328990da1d6ea29355be596c08fcdae2f10e8384), [commit](../commit/14a08dd2c5ba31d60298b0f49b3231b5223b8fab))
 * Enable Chrome Frame for all versions of IE
  + IE 10 has dropped those IE tags that went inside of comments, so it excluded IE10+
 * Inform end user of the CSS Column bug (unless they are using Firefox where it works)
