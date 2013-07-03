@@ -43,6 +43,10 @@ sudo service apache2 restart
  + Session expires after 24hours (there is no logout button/link, just delete the cookie)
  + No email address required, just a name and password
 * Redo the save settings back-end (which fixed a bug)
+* Overhaul the imgur unloader
+ + Add album support
+ + Obsolete imgur key (you couldn't even get version 2 keys anymore as far as I know)
+ + Add imgur file manager
 
 
 [PHP Scanner Server 1.3-6](http://www.mediafire.com/?d10l4vl5kl20zkq) ([commit](../commit/6badd8038ea0a3dd383455982014277ab8985228), [commit](../commit/b2c43afb2e02532381da356941fd1a9dcdd10fb4), [commit](../commit/b2c43afb2e02532381da356941fd1a9dcdd10fb4), [commit](../commit/e57494c09003540899a7566c7bf19cd1f1f20eaf), [commit](../commit/dfd9a80da62677f7bafe7b2e058f35bb1eebe055), [commit](../commit/87cccef5d77146d268cd75f452883b11d5cf9ac8), [commit](../commit/9d1b756d2208003b966d8dc07ea6f6205a4782c6), [commit](../commit/f5f2a5cf005ea4aac21be445ca9b55a1987f9282))
