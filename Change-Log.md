@@ -25,8 +25,8 @@ There is also some useful info on the 1st post such as enabling simple scan acro
  + Cause of issue: ``"lp\n" != "lp"``
 * Add links to the wiki to the release notes page
 * Redo ``download.php``, that thing was a mess
-* 404 errors now go to the home page
- + You can enable more error pages in [.htaccess](../blob/master/.htaccess), just uncomment them (hope you like cats)
+* Added error pages (404 and 403)
+ + You can enable more other error pages in [.htaccess](../blob/master/.htaccess), just uncomment them (hope you like cats)<br>included alternatives to thre 404/403 error pages
 * Add a redirect for /favicon.ico via .htaccess
  + To make it work run:
 ```
