@@ -4,7 +4,7 @@ You are welcome to look through them.<br/>
 There is also some useful info on the 1st post such as enabling simple scan across your network.<br/>
 **Easy to use installers and a updater are on the [Downloads](./Downloads) page**
 
-[PHP Scanner Server 1.3-7_dev](../archive/master.tar.gz) ([commit](../commit/de0346b2742bb9367090fd5cd6f609277824c967), [commit](../commit/70e0a7e6f411f5272c8a079c703599f23289423c), [commit](../commit/2dddf541da79405dbb8e350e7d246fa93aee1975), [commit](../commit/56ee5c774f63e499d50643dac24419ecd09a62c7), [commit](../commit/6717eb0b1c5827fd1555130c95050676dad3c9fa), [commit](../commit/328990da1d6ea29355be596c08fcdae2f10e8384), [commit](../commit/14a08dd2c5ba31d60298b0f49b3231b5223b8fab), [commit](../commit/1fda25decc9dab12febb64a2daa54dd061643d1d), [commit](../commit/edd0173475c9b5c57b43c7fcc6d88f0a98da0123))
+[PHP Scanner Server 1.3-7_dev](../archive/master.tar.gz) ([commit](../commit/de0346b2742bb9367090fd5cd6f609277824c967), [commit](../commit/70e0a7e6f411f5272c8a079c703599f23289423c), [commit](../commit/2dddf541da79405dbb8e350e7d246fa93aee1975), [commit](../commit/56ee5c774f63e499d50643dac24419ecd09a62c7), [commit](../commit/6717eb0b1c5827fd1555130c95050676dad3c9fa), [commit](../commit/328990da1d6ea29355be596c08fcdae2f10e8384), [commit](../commit/14a08dd2c5ba31d60298b0f49b3231b5223b8fab), [commit](../commit/1fda25decc9dab12febb64a2daa54dd061643d1d), [commit](../commit/edd0173475c9b5c57b43c7fcc6d88f0a98da0123), [commit](../commit/00124178643b2a082484d586cac98057d789bd90))
 * Enable Chrome Frame for all versions of IE
  + IE 10 has dropped those IE tags that went inside of comments, so it excluded IE10+
 * Inform end user of the CSS Column bug (unless they are using Firefox where it works)
@@ -53,6 +53,10 @@ sudo service apache2 restart
 * Drop redundant code running at page load on the scan page (before scan and after scan)
 * Add missing data validation in the paper manager
 * Add page for phpinfo
+* Spell out the file format name
+* fix single page pdf download size bug
+ + Please don't be wrong again
+* Long server names are now trimmed to not cover the logo in the header
 
 [PHP Scanner Server 1.3-6](http://www.mediafire.com/?d10l4vl5kl20zkq) ([commit](../commit/6badd8038ea0a3dd383455982014277ab8985228), [commit](../commit/b2c43afb2e02532381da356941fd1a9dcdd10fb4), [commit](../commit/b2c43afb2e02532381da356941fd1a9dcdd10fb4), [commit](../commit/e57494c09003540899a7566c7bf19cd1f1f20eaf), [commit](../commit/dfd9a80da62677f7bafe7b2e058f35bb1eebe055), [commit](../commit/87cccef5d77146d268cd75f452883b11d5cf9ac8), [commit](../commit/9d1b756d2208003b966d8dc07ea6f6205a4782c6), [commit](../commit/f5f2a5cf005ea4aac21be445ca9b55a1987f9282))
 * Auto update checker (can be disabled at the top of [index.php](../blob/master/index.php#L6))
