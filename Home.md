@@ -48,6 +48,8 @@ Can be disabled at the top of [index.php](blob/master/index.php#L4)
 * Email scans directly from the server using your own email account
  + Auto detect email server settings based on email address domain as well as [Thunderbird](https://www.mozilla.org/en-US/thunderbird/)
 * Upload scans to the Internet ([imgur.com](http://imgur.com))
+ + Both Albums and Images (Anonymously only, not linked to a account)
+ + Included image manager for uploaded images (none for albums, at least not yet)<br/>All images in a album are added to the manager
 * User friendly (you don't need to take a class to use it)
  + Only offers options options compatible with your hardware
 * Customizable color theme
