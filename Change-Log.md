@@ -4,7 +4,7 @@ You are welcome to look through them.<br/>
 There is also some useful info on the 1st post such as enabling simple scan across your network.<br/>
 **Easy to use installers and a updater are on the [Downloads](./Downloads) page**
 
-[PHP Scanner Server 1.3-8_dev](../archive/master.tar.gz) ([commit](../commit/84b79de0bbfd13f2e29577aab27f5c14f3ddc232))
+[PHP Scanner Server 1.3-8_dev](../archive/master.tar.gz) ([commit](../commit/84b79de0bbfd13f2e29577aab27f5c14f3ddc232), [commit](../commit/d5757e797bbea6003a02c1192af6e8221f0fe084))
 * Add tool tips to uploaded images
 * Clean up code that Firefox said I did wrong
  + These have no effect on how the page is rendered, just makes the code more formal
