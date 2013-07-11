@@ -11,11 +11,10 @@ There is also some useful info on the 1st post such as enabling simple scan acro
 * Now [valid HTML5](http://validator.w3.org/), based on the current standard of July 10th, 2013
  + ``./inc/phpinfo.php`` varies depending on the installed PHP version
 * PDF files now open within the browser if it has a plugin for them (Firefox and Google Chrome have this build it, but Firefox's is open source)
-* Add more space between the button icons above images<br/>Turing testing i hit the wrong one on more than one occasion
+* Add more space between the button icons above images<br/>During testing I hit the wrong one on more than one occasion
 * Add non-linked HTML code for imgur uploads
 * When you click a imgur code it is copied to the clipboard instead of just highlighting it so you can copy it faster
  + IE only, everyone else considers it a security problem and i am not using adobe flash to circumvent this security feature
-
 
 [PHP Scanner Server 1.3-7](http://www.mediafire.com/?7k7qpcwkpnbybez) ([commit](../commit/de0346b2742bb9367090fd5cd6f609277824c967), [commit](../commit/70e0a7e6f411f5272c8a079c703599f23289423c), [commit](../commit/2dddf541da79405dbb8e350e7d246fa93aee1975), [commit](../commit/56ee5c774f63e499d50643dac24419ecd09a62c7), [commit](../commit/6717eb0b1c5827fd1555130c95050676dad3c9fa), [commit](../commit/328990da1d6ea29355be596c08fcdae2f10e8384), [commit](../commit/14a08dd2c5ba31d60298b0f49b3231b5223b8fab), [commit](../commit/1fda25decc9dab12febb64a2daa54dd061643d1d), [commit](../commit/edd0173475c9b5c57b43c7fcc6d88f0a98da0123), [commit](../commit/00124178643b2a082484d586cac98057d789bd90), [commit](../commit/d0d6054b2be630d801d35968d2457a2438b7f673), [commit](../commit/70ee8dee579ce581b47d493b751434dedddd2f18), [commit](../commit/b57642c60069422591b647360fdf9b4998ef1704))
 * Enable Chrome Frame for all versions of IE
