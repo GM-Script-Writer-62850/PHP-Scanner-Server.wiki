@@ -4,7 +4,7 @@ You are welcome to look through them.<br/>
 There is also some useful info on the 1st post such as enabling simple scan across your network.<br/>
 **Easy to use installers and a updater are on the [Downloads](./Downloads) page**
 
-[PHP Scanner Server 1.3-8_dev](../archive/master.tar.gz) ([commit](../commit/84b79de0bbfd13f2e29577aab27f5c14f3ddc232), [commit](../commit/d5757e797bbea6003a02c1192af6e8221f0fe084), [commit](../commit/f3d5352bd866b7843e531bf139d538993d00063d), [commit](../commit/6c6fc12317d71a12eb5c74642210d43ee5c358f0), [commit](../commit/b95b5fc0444319897be0e9ab8406b853c54440a9), [commit](../commit/785cefd6937c66a460a862f3116134f2c04f8295), [commit](../commit/1d1e7253452ba742836d753feb0091da4f8299da))
+[PHP Scanner Server 1.3-8_dev](../archive/master.tar.gz) ([commit](../commit/84b79de0bbfd13f2e29577aab27f5c14f3ddc232), [commit](../commit/d5757e797bbea6003a02c1192af6e8221f0fe084), [commit](../commit/f3d5352bd866b7843e531bf139d538993d00063d), [commit](../commit/6c6fc12317d71a12eb5c74642210d43ee5c358f0), [commit](../commit/b95b5fc0444319897be0e9ab8406b853c54440a9), [commit](../commit/785cefd6937c66a460a862f3116134f2c04f8295), [commit](../commit/1d1e7253452ba742836d753feb0091da4f8299da), [commit](../commit/5c0e24f96641ae43ee75f3e4d1f2d3196cf351ef))
 * Add tool tips to uploaded images
 * Clean up code that Firefox said I did wrong
  + These have no effect on how the page is rendered, just makes the code more formal
