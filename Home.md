@@ -28,7 +28,7 @@ I know you would like to see how it looks before installing so there are [screen
  + Both images and text files
  + Image Contrast
  + Image Brightness
- + Rotate images (with live preview in non-IE browsers)
+ + Rotate images (with live preview in browsers<sup>Excluding IE 8 and below</sup>)
  + Scale images (make them bigger/smaller)
  + Crop images (using [imgAreaSelect](http://odyniec.net/projects/imgareaselect/) for the UI)
  + Change the color mode [Line Art (black and white no gray), Grayscale, and color]
@@ -68,7 +68,7 @@ Can be disabled at the top of [index.php](blob/master/index.php#L4)
  + Requires client have a configured printer
 * Supports most browsers
  + See [README](blob/master/README#L120)
- + IE 8 is supported well enough to tell you why it can't do something when you try to, assuming it can't.<br>Most stuff does work in IE 8 it just looks like crap
+ + While IE8 is supported, I don't recommend using it. (It work, but it looks like crap)
 * Check for updates from the configuration page
  + Requires a Internet connection on the server
 * Auto automatically check for updates (as of 1.3-6)
