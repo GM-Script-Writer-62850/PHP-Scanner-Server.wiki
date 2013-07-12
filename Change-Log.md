@@ -10,6 +10,7 @@ There is also some useful info on the 1st post such as enabling simple scan acro
  + These have no effect on how the page is rendered, just makes the code more formal
 * Now [valid HTML5](http://validator.w3.org/), based on the current standard on July 10th, 2013
  + ``./inc/phpinfo.php`` varies depending on the installed PHP version
+ + The cool stuff is CSS3, not using any of the new HTML5 features like canvas, video, or audio tag<br/>just the updated standard
 * PDF files now open within the browser if it has a plugin for them (Firefox and Google Chrome have this build it, but Firefox's is open source)
 * Add more space between the button icons above images<br/>During testing I hit the wrong one on more than one occasion
 * Add non-linked HTML code for imgur uploads
