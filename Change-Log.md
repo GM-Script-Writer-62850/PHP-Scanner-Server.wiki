@@ -20,6 +20,7 @@ There is also some useful info on the 1st post such as enabling simple scan acro
 * IE8 is now supported
  + It looks like crap and I recommend the end user to upgrade, but it is no longer required
  + No idea why XMLHttpRequest suddenly started working in it, could have swore that did not work in IE8, but since it does I can now support IE8 here
+ + Added IE 6 and 7 css hacks to make it a little better in them
 * Fixed some errors/bugs I found
  + Imgur upload error handling
  + previewlinks.php was broken, it is fixed now
