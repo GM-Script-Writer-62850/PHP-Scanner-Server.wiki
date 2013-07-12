@@ -8,7 +8,7 @@ There is also some useful info on the 1st post such as enabling simple scan acro
 * Add tool tips to uploaded images
 * Clean up code that Firefox said I did wrong
  + These have no effect on how the page is rendered, just makes the code more formal
-* Now [valid HTML5](http://validator.w3.org/), based on the current standard of July 10th, 2013
+* Now [valid HTML5](http://validator.w3.org/), based on the current standard on July 10th, 2013
  + ``./inc/phpinfo.php`` varies depending on the installed PHP version
 * PDF files now open within the browser if it has a plugin for them (Firefox and Google Chrome have this build it, but Firefox's is open source)
 * Add more space between the button icons above images<br/>During testing I hit the wrong one on more than one occasion
