@@ -8,3 +8,5 @@ A 'SANE' issue is a upstream issue, possibly with the driver
  + As of version 1.3-3 it will try to create them if they don't exist and tell you to do it on failure
 4. Windows 7 thinks bulk downloads (zip format) are corrupt, they opened just fine in peazip
 5. In the event that when you start a scan that does not begin at the top left corner of the bay some scanners will not scan the correct area, they get the size right but the location wrong (This is a SANE issue)
+6. In IE 8 when viewing text files if tesseract was unable to find any text, you don't get the notice ("Tesseract was unable to find any text in the scan.") like modern browsers do
+ + Just upgrade from IE8 to something else IE8 sucks
