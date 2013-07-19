@@ -4,7 +4,7 @@ You are welcome to look through them.<br/>
 There is also some useful info on the 1st post such as enabling simple scan across your network.<br/>
 **Easy to use installers and a updater are on the [Downloads](./Downloads) page**
 
-[PHP Scanner Server 1.3-8_dev](../archive/master.tar.gz) ([commit](../commit/84b79de0bbfd13f2e29577aab27f5c14f3ddc232), [commit](../commit/d5757e797bbea6003a02c1192af6e8221f0fe084), [commit](../commit/f3d5352bd866b7843e531bf139d538993d00063d), [commit](../commit/6c6fc12317d71a12eb5c74642210d43ee5c358f0), [commit](../commit/b95b5fc0444319897be0e9ab8406b853c54440a9), [commit](../commit/785cefd6937c66a460a862f3116134f2c04f8295), [commit](../commit/1d1e7253452ba742836d753feb0091da4f8299da), [commit](../commit/5c0e24f96641ae43ee75f3e4d1f2d3196cf351ef), [commit](../commit/f656844bc56edb3b4bc210f30a5b723ec34b246b), [commit](../commit/1578602e395217ed44ac08414ed05e49c8cef9f3), [commit](../commit/5fe82f0fa9586fcd9830ee3e3feb9e8c1d76cb2b), [commit](../commit/44e58a3ee226dcb85939c3b19c1ab927692bdb30), [commit](../commit/bcdbfe36acc757831178dfc92bdec1cea6156a20), [commit](../commit/7e26bab8b8ad0a72cc1148aa76a9a2b94dd62346), [commit](../commit/3c9b2ba95acc487bf9e5416fb90aaba890c2480e), [commit](../commit/e3dcbaad0411f63a88051789f0ce36b153db460e), [commit](../commit/d18e2e8e186cfc1a017ca4f053a9c1e1d167024d), [commit](../commit/754f606db1c76aa8832006ce4339207635647ae6))
+[PHP Scanner Server 1.3-8_dev](../archive/master.tar.gz) ([commit](../commit/84b79de0bbfd13f2e29577aab27f5c14f3ddc232), [commit](../commit/d5757e797bbea6003a02c1192af6e8221f0fe084), [commit](../commit/f3d5352bd866b7843e531bf139d538993d00063d), [commit](../commit/6c6fc12317d71a12eb5c74642210d43ee5c358f0), [commit](../commit/b95b5fc0444319897be0e9ab8406b853c54440a9), [commit](../commit/785cefd6937c66a460a862f3116134f2c04f8295), [commit](../commit/1d1e7253452ba742836d753feb0091da4f8299da), [commit](../commit/5c0e24f96641ae43ee75f3e4d1f2d3196cf351ef), [commit](../commit/f656844bc56edb3b4bc210f30a5b723ec34b246b), [commit](../commit/1578602e395217ed44ac08414ed05e49c8cef9f3), [commit](../commit/5fe82f0fa9586fcd9830ee3e3feb9e8c1d76cb2b), [commit](../commit/44e58a3ee226dcb85939c3b19c1ab927692bdb30), [commit](../commit/bcdbfe36acc757831178dfc92bdec1cea6156a20), [commit](../commit/7e26bab8b8ad0a72cc1148aa76a9a2b94dd62346), [commit](../commit/3c9b2ba95acc487bf9e5416fb90aaba890c2480e), [commit](../commit/e3dcbaad0411f63a88051789f0ce36b153db460e), [commit](../commit/d18e2e8e186cfc1a017ca4f053a9c1e1d167024d), [commit](../commit/754f606db1c76aa8832006ce4339207635647ae6), [commit](../commit/0c98673452e58b28797cbcd53e9bdecfaf6cbbdd))
 * Add tool tips to uploaded images
 * Clean up code that Firefox said I did wrong
  + These have no effect on how the page is rendered, just makes the code more formal
@@ -75,6 +75,20 @@ There is also some useful info on the 1st post such as enabling simple scan acro
  + I have no idea why the apply button is a color wheel icon but it is what i is
  + You now have 11 colors you can choose instead of just a combination of 2 colors
  + All the old color schemes are still there
+ + Has 2 themes
+* Add box shadow to tool tips
+* Redo the folder structure
+* Add custom IndexOf page
+* Prevent user from generating errors by trying to view php files that are external resource files
+* Move settings from the top of index.php to config.php
+* Add new fake scanner
+* Add duplex scan support for Epson scanners
+ + They seem to use a different option than HP scanners
+* Improved the PHP config page
+ + More effectively prevent horizontal scrollbar
+* Detect scanimage crash when checking for scanners
+* Fix fake scanners option
+
 
 [PHP Scanner Server 1.3-7](http://www.mediafire.com/?7k7qpcwkpnbybez) ([commit](../commit/de0346b2742bb9367090fd5cd6f609277824c967), [commit](../commit/70e0a7e6f411f5272c8a079c703599f23289423c), [commit](../commit/2dddf541da79405dbb8e350e7d246fa93aee1975), [commit](../commit/56ee5c774f63e499d50643dac24419ecd09a62c7), [commit](../commit/6717eb0b1c5827fd1555130c95050676dad3c9fa), [commit](../commit/328990da1d6ea29355be596c08fcdae2f10e8384), [commit](../commit/14a08dd2c5ba31d60298b0f49b3231b5223b8fab), [commit](../commit/1fda25decc9dab12febb64a2daa54dd061643d1d), [commit](../commit/edd0173475c9b5c57b43c7fcc6d88f0a98da0123), [commit](../commit/00124178643b2a082484d586cac98057d789bd90), [commit](../commit/d0d6054b2be630d801d35968d2457a2438b7f673), [commit](../commit/70ee8dee579ce581b47d493b751434dedddd2f18), [commit](../commit/b57642c60069422591b647360fdf9b4998ef1704))
 * Enable Chrome Frame for all versions of IE
