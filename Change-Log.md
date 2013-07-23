@@ -7,7 +7,7 @@ There is also some useful info on the 1st post such as enabling simple scan acro
 * Color Picker upgrades
  + Use CSS3 gradients instead of downloading images saving 10.7kB of of network resources (when supported)<br/>There are 3 of them (colorpicker_overlay.png, colorpicker_select.gif, and colorpicker_hue.png)<br/>I would delete these but IE 8/9 require them
  + Change cursor icon on Hue slider to pointer unless you are on the slider
- + Fix placement
+ + Fix placement (was off by 7 pixles)
 * Theme Adjustments
  + Rotate logo text
 * Throw more IE 6/7 css hacks at them cause I had nothing better to do
