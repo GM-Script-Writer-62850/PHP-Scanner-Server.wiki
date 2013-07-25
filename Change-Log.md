@@ -3,17 +3,23 @@ All release notes are prior to 1.2-9 are in a thread at [ubuntuforums.org](http:
 You are welcome to look through them.<br/>
 There is also some useful info on the 1st post such as enabling simple scan across your network.<br/>
 **Easy to use installers and a updater are on the [Downloads](./Downloads) page**
-[1.3-9]
+
+1.3-9_dev
 * Color Picker upgrades
  + Use CSS3 gradients instead of downloading images saving 10.7kB of of network resources (when supported)<br/>There are 3 of them (colorpicker_overlay.png, colorpicker_select.gif, and colorpicker_hue.png)<br/>I would delete these but IE 8/9 require them
  + Change cursor icon on Hue slider to pointer unless you are on the slider
- + Fix placement (was off by 7 pixles)
+ + Fix placement (was off by 7 pixels)
 * Theme Adjustments
  + Rotate logo text
 * Throw more IE 6/7 css hacks at them cause I had nothing better to do
 * Overhaul the back-end for the icon buttons/links above images
  + Easer to add/remove icons
  + Delete previewlinks.php, it was a pathetic attempt to do this a long time ago and it only worked on 2 pages (when it is not broken)
+* Add 'use strict' to the javascript files
+ + It tells modern browsers that the script should not have errors so it can run it faster
+* Replace imgAreaSelects pack.js with the min.js version
+ + Faster loading
+* Fix javascript disabled notice (broke when adding fadin/out messages)
 
 [PHP Scanner Server 1.3-8](../archive/master.tar.gz) ([commit](../commit/84b79de0bbfd13f2e29577aab27f5c14f3ddc232), [commit](../commit/d5757e797bbea6003a02c1192af6e8221f0fe084), [commit](../commit/f3d5352bd866b7843e531bf139d538993d00063d), [commit](../commit/6c6fc12317d71a12eb5c74642210d43ee5c358f0), [commit](../commit/b95b5fc0444319897be0e9ab8406b853c54440a9), [commit](../commit/785cefd6937c66a460a862f3116134f2c04f8295), [commit](../commit/1d1e7253452ba742836d753feb0091da4f8299da), [commit](../commit/5c0e24f96641ae43ee75f3e4d1f2d3196cf351ef), [commit](../commit/f656844bc56edb3b4bc210f30a5b723ec34b246b), [commit](../commit/1578602e395217ed44ac08414ed05e49c8cef9f3), [commit](../commit/5fe82f0fa9586fcd9830ee3e3feb9e8c1d76cb2b), [commit](../commit/44e58a3ee226dcb85939c3b19c1ab927692bdb30), [commit](../commit/bcdbfe36acc757831178dfc92bdec1cea6156a20), [commit](../commit/7e26bab8b8ad0a72cc1148aa76a9a2b94dd62346), [commit](../commit/3c9b2ba95acc487bf9e5416fb90aaba890c2480e), [commit](../commit/e3dcbaad0411f63a88051789f0ce36b153db460e), [commit](../commit/d18e2e8e186cfc1a017ca4f053a9c1e1d167024d), [commit](../commit/754f606db1c76aa8832006ce4339207635647ae6), [commit](../commit/0c98673452e58b28797cbcd53e9bdecfaf6cbbdd), [commit](../commit/b9e7115e53212f88c3c9d68a091403f627e07070) , [commit](../commit/4b5e1f04564107764be8d76cb8c74acbed48ca68), [commit](../commit/d02b182f1f14056405ce7e0c939cadc59a96c91f))
 * Add tool tips to uploaded images
