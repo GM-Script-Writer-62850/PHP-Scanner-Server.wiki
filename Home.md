@@ -22,7 +22,7 @@ I know you would like to see how it looks before installing so there are [screen
 * Document Feeder scanning (given hardware supports it)
 * Double sided scanning (given hardware supports it)
 * Optional Login system
- + Enable on line 7 of [index.php](blob/master/index.php#L7)
+ + Enable on line 6 of [config.php](blob/master/config.php#L6)<br/>The next line controls the max login duration
  + Allows any name/password without restriction
 * Edit scans
  + Both images and text files
@@ -37,10 +37,10 @@ I know you would like to see how it looks before installing so there are [screen
 * Download a zip file of scans (useful for some phones)
 * Diagnostic features (Error handling/debug info)
  + Can even can give you fortunes in the debug console at every page load<br>
-Can be disabled at the top of [index.php](blob/master/index.php#L4)
+Can be disabled at the top of [config.php](blob/master/config.php#L3)
  + Tell you how to fix common issues
 * Warn about low disk space
- + Defined on at the top of [index.php](blob/master/index.php#L3)
+ + Defined on at the top of [config.php](blob/master/config.php#L2)
 * Secure (don't allow unchecked access to the command line)
  + Even if there was a security hole the system permissions should prevent damage
  + No back doors
@@ -63,7 +63,7 @@ Can be disabled at the top of [index.php](blob/master/index.php#L4)
  + Not enabled by default
  + Old is defined at the top of [cleaner.php](blob/master/cleaner.php#L2)
 * Simulate scanners for development
- + Option at the top of [index.php](blob/master/index.php#L5)
+ + Option at the top of [config.php](blob/master/config.php#L4)
 * Print scans
  + Requires client have a configured printer
 * Supports most browsers
@@ -72,7 +72,7 @@ Can be disabled at the top of [index.php](blob/master/index.php#L4)
 * Check for updates from the configuration page
  + Requires a Internet connection on the server
 * Auto automatically check for updates (as of 1.3-6)
- + Can be disabled at the top of [index.php](blob/master/index.php#L6)
+ + Can be disabled at the top of [config.php](blob/master/config.php#L5)
 * Advertisement free (no ads)
  + Does saying "Scanned with PHP Scanner Server" in emails count as a add? (It is mainly to keep you from getting blamed for lack of fancy formating in the email)
 
