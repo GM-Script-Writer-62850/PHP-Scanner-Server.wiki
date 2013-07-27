@@ -4,7 +4,7 @@ You are welcome to look through them.<br/>
 There is also some useful info on the 1st post such as enabling simple scan across your network.<br/>
 **Easy to use installers and a updater are on the [Downloads](./Downloads) page**
 
-[PHP Scanner Server 1.3-9](http://www.mediafire.com/?2wluot835jz3nsg) [commit](../commit/1b5b2936643068cd35abdcf6c75a07ed36b9d728)
+[PHP Scanner Server 1.3-9](http://www.mediafire.com/?2wluot835jz3nsg) ([commit](../commit/1b5b2936643068cd35abdcf6c75a07ed36b9d728))
 * Color Picker upgrades
  + Use CSS3 gradients instead of downloading images saving 10.7kB of of network resources (when supported)<br/>There are 3 of them (colorpicker_overlay.png, colorpicker_select.gif, and colorpicker_hue.png)<br/>I would delete these but IE 8/9 require them
  + Change cursor icon on Hue slider to pointer unless you are on the slider
