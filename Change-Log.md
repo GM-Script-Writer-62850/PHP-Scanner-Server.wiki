@@ -4,9 +4,12 @@ You are welcome to look through them.<br/>
 There is also some useful info on the 1st post such as enabling simple scan across your network.<br/>
 **Easy to use installers and a updater are on the [Downloads](./Downloads) page**
 
-Upcoming release ([commit](../commit/62944dca1ae2116867b89137b3c777321990c564))
-* Fix +/- key in IE11 for increase/decrease numbers
+Upcoming release
+* Fix +/- key in IE11 for increase/decrease numbers [[commit](../commit/62944dca1ae2116867b89137b3c777321990c564)]
  + Not sure if IE10 is effected 
+* Fix bad file names in some downloads [[commit](/commit/28e6f294ec0cd7f0572d9123f2e8c6e07bd47a4a)]
+* Add ruler to scan page and allow region select before 1st scan
+ + Does not apply to IE8
 
 [PHP Scanner Server 1.3-9](http://www.mediafire.com/?2wluot835jz3nsg) ([commit](../commit/1b5b2936643068cd35abdcf6c75a07ed36b9d728))
 * Color Picker upgrades
