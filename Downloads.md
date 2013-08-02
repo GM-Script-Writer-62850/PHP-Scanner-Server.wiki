@@ -1,5 +1,5 @@
 ### Easy Installers
-Installers have been updated for apache 2.4 2013-8-2 (YYYY-M-D)<br/>
+Installers have been updated for apache 2.4 as of 2013-8-2 (YYYY-M-D)<br/>
 1.21KB [updater.zip](http://www.mediafire.com/?v8cbhb1np11h175) - Run this bash script to update a existing install of PHP Scanner Server (Should work on any install)<br/>
 1.43KB [install_git_version.zip](http://www.mediafire.com/?n39eehbim3k73gy) - Run this bash script via terminal to install the latest version of PHP-Server-Scanner (<b>Includes dev version</b>)<br/>
 1.20KB [install.zip](http://www.mediafire.com/?ctdbn9xbnrlbiox) - Run this bash script via terminal to install PHP-Server-Scanner (Version >= 3.1-1) on *ubuntu (for the lazy)<br/>
