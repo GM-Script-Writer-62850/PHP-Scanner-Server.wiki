@@ -13,6 +13,7 @@ There is also some useful info on the 1st post such as enabling simple scan acro
 * Define character encoding in emails as UTF-8
 * Add HTML5 ruler and allow region select before 1st scan
  + Does not apply to IE8
+ + You can alter the measurement unit on [line 10 of config.php](../blob/master/config.php#L10), the default in US inches
  + The horizontal ruler does not expect 3 digit numbers<br>The only real world scenario for this with B0 paper<sup>100 cm wide</sup> while using the metric system of centimeters
 
 [PHP Scanner Server 1.3-9](http://www.mediafire.com/?2wluot835jz3nsg) ([commit](../commit/1b5b2936643068cd35abdcf6c75a07ed36b9d728))
