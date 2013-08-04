@@ -8,11 +8,10 @@ There is also some useful info on the 1st post such as enabling simple scan acro
 * Fix +/- key in IE11 for increase/decrease numbers [[commit](../commit/62944dca1ae2116867b89137b3c777321990c564)]
  + Not sure if IE10 is effected 
 * Fix bad file names in some downloads [[commit](/commit/28e6f294ec0cd7f0572d9123f2e8c6e07bd47a4a)]
-* Add ruler to scan page and allow region select before 1st scan
- + Does not apply to IE8
 * Fix scanner location info in the drop down for scanners on other systems
 * Don't try to record UUID of scanners on other system
-* Add HTML5 ruler
+* Add HTML5 ruler and allow region select before 1st scan
+ + Does not apply to IE8
  + The horizontal ruler does not expect 3 digit numbers<br> The only real world scenario for this with B0 paper while using the metric system of centimeters
 
 [PHP Scanner Server 1.3-9](http://www.mediafire.com/?2wluot835jz3nsg) ([commit](../commit/1b5b2936643068cd35abdcf6c75a07ed36b9d728))
