@@ -10,6 +10,7 @@ There is also some useful info on the 1st post such as enabling simple scan acro
 * Fix bad file names in some downloads [[commit](/commit/28e6f294ec0cd7f0572d9123f2e8c6e07bd47a4a)]
 * Fix scanner location info in the drop down for scanners on other systems
 * Don't try to record UUID of scanners on other system
+* Define character encoding in emails as UTF-8
 * Add HTML5 ruler and allow region select before 1st scan
  + Does not apply to IE8
  + The horizontal ruler does not expect 3 digit numbers<br>The only real world scenario for this with B0 paper<sup>100 cm wide</sup> while using the metric system of centimeters
