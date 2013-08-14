@@ -4,6 +4,9 @@ You are welcome to look through them.<br/>
 There is also some useful info on the 1st post such as enabling simple scan across your network.<br/>
 **Easy to use installers and a updater are on the [Downloads](./Downloads) page**
 
+[PHP Scanner Server Next](../archive/master.tar.gz)
+* Make ruler respect orientation [commit](../commit/dfc32f7d0217899f4dcfc2302356b9444acaddc5)
+
 [PHP Scanner Server 1.3-10](http://www.mediafire.com/?230k3r8yn25ss0c) ([commit](../commit/fd30389d9dd9b7b71e24fd70f7d0236badf3817a))
 * Fix +/- key in IE11 for increase/decrease numbers [[commit](../commit/62944dca1ae2116867b89137b3c777321990c564)]
  + Not sure if IE10 is effected 
