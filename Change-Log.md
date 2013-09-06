@@ -7,6 +7,7 @@ There is also some useful info on the 1st post such as enabling simple scan acro
 [PHP Scanner Server Next](../archive/master.tar.gz)
 * Make ruler respect orientation [[commit](../commit/dfc32f7d0217899f4dcfc2302356b9444acaddc5)]
 * Fix View file links [[commit](../commit/6e63e646892eee64b8447f8f0cc6ac0f50804685)]
+* Add comma to error message for grammer [[commit](../commit/d6e218e26920a1db99f6bf3981f1e313ff479946)]
 
 [PHP Scanner Server 1.3-10](http://www.mediafire.com/?230k3r8yn25ss0c) ([commit](../commit/fd30389d9dd9b7b71e24fd70f7d0236badf3817a))
 * Fix +/- key in IE11 for increase/decrease numbers [[commit](../commit/62944dca1ae2116867b89137b3c777321990c564)]
