@@ -4,14 +4,14 @@ You are welcome to look through them.<br/>
 There is also some useful info on the 1st post such as enabling simple scan across your network.<br/>
 **Easy to use installers and a updater are on the [Downloads](./Downloads) page**
 
-[PHP Scanner Server Next](../archive/master.tar.gz)
+[PHP Scanner Server 1.3-11](../archive/master.tar.gz)
 * Make ruler respect orientation [[commit](../commit/dfc32f7d0217899f4dcfc2302356b9444acaddc5)]
 * Fix View file links [[commit](../commit/6e63e646892eee64b8447f8f0cc6ac0f50804685)]
 * Add comma to error message for grammer [[commit](../commit/d6e218e26920a1db99f6bf3981f1e313ff479946)]
 * Fix html tag in a error message [[commit](../commit/c6c3c72970ba63bdce294b42f6a3ac7b16b9c824)]
 * Add check to make sure _php5-json_ is installed, if it is required [[commit](f36ebf3b0ee50beb196b572697433c9e298c166c)]
-* Fix some minor grammar/punctuation issues
-* Add some Time Zone code to prevent warning message in new versions of PHP (>5.1)
+* Fix a minor punctuation issues [[commit](../commit/7643e6bf78f9d0a886f393e3da974525b0bb21a1#diff-3)]
+* Add some Time Zone code to prevent warning message in new versions of PHP (>5.1) [[commit](../commit/7643e6bf78f9d0a886f393e3da974525b0bb21a1#diff-1)]
 
 [PHP Scanner Server 1.3-10](http://www.mediafire.com/?230k3r8yn25ss0c) ([commit](../commit/fd30389d9dd9b7b71e24fd70f7d0236badf3817a))
 * Fix +/- key in IE11 for increase/decrease numbers [[commit](../commit/62944dca1ae2116867b89137b3c777321990c564)]
