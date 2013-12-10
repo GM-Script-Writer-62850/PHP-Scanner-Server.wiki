@@ -11,7 +11,7 @@ There is also some useful info on the 1st post such as enabling simple scan acro
 * Fix html tag in a error message [[commit](../commit/c6c3c72970ba63bdce294b42f6a3ac7b16b9c824)]
 * Add check to make sure _php5-json_ is installed, if it is required [[commit](f36ebf3b0ee50beb196b572697433c9e298c166c)]
 * Fix a minor punctuation issues [[commit](../commit/7643e6bf78f9d0a886f393e3da974525b0bb21a1#diff-3)]
-* Add some Time Zone code to prevent warning message in new versions of PHP (>5.1) [[commit](../commit/7643e6bf78f9d0a886f393e3da974525b0bb21a1#diff-1)]
+* Add some Time Zone code to prevent warning message in new versions of PHP (>=5.1) [[commit](../commit/7643e6bf78f9d0a886f393e3da974525b0bb21a1#diff-1)]
 
 [PHP Scanner Server 1.3-10](http://www.mediafire.com/?230k3r8yn25ss0c) ([commit](../commit/fd30389d9dd9b7b71e24fd70f7d0236badf3817a))
 * Fix +/- key in IE11 for increase/decrease numbers [[commit](../commit/62944dca1ae2116867b89137b3c777321990c564)]
