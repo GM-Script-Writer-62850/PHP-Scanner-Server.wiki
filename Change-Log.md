@@ -4,7 +4,7 @@ You are welcome to look through them.<br/>
 There is also some useful info on the 1st post such as enabling simple scan across your network.<br/>
 **Easy to use installers and a updater are on the [Downloads](./Downloads) page**
 
-[PHP Scanner Server 1.3-11](../archive/master.tar.gz)
+[PHP Scanner Server 1.3-11](../archive/master.tar.gz) ([commit](../commit/0b8ff97c1aea26ebd4e1b56043170317b69f6d5b))
 * Make ruler respect orientation [[commit](../commit/dfc32f7d0217899f4dcfc2302356b9444acaddc5)]
 * Fix View file links [[commit](../commit/6e63e646892eee64b8447f8f0cc6ac0f50804685)]
 * Add comma to error message for grammer [[commit](../commit/d6e218e26920a1db99f6bf3981f1e313ff479946)]
