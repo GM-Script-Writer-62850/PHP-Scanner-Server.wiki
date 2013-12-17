@@ -4,13 +4,13 @@ You are welcome to look through them.<br/>
 There is also some useful info on the 1st post such as enabling simple scan across your network.<br/>
 **Easy to use installers and a updater are on the [Downloads](./Downloads) page**
 
-<!--[PHP Scanner Server NEXT](../archive/master.tar.gz)
-* Same as below, for now
--->
+[PHP Scanner Server NEXT](../archive/master.tar.gz)
+* README touch-ups [[commit](../commit/8e3fff55bf8d5316089f282b2e563ceb7a206045), [commit](../commit/34b9bc9469af22d54bc8d370651c3ff67568716f)]
+
 [PHP Scanner Server 1.3-11](http://www.mediafire.com/?bna3sg5gmdl2it7) ([commit](../commit/0b8ff97c1aea26ebd4e1b56043170317b69f6d5b))
 * Make ruler respect orientation [[commit](../commit/dfc32f7d0217899f4dcfc2302356b9444acaddc5)]
 * Fix View file links [[commit](../commit/6e63e646892eee64b8447f8f0cc6ac0f50804685)]
-* Add comma to error message for grammer [[commit](../commit/d6e218e26920a1db99f6bf3981f1e313ff479946)]
+* Add comma to error message for grammar [[commit](../commit/d6e218e26920a1db99f6bf3981f1e313ff479946)]
 * Fix html tag in a error message [[commit](../commit/c6c3c72970ba63bdce294b42f6a3ac7b16b9c824)]
 * Add check to make sure _php5-json_ is installed, if it is required [[commit](f36ebf3b0ee50beb196b572697433c9e298c166c)]
 * Fix a minor punctuation issues [[commit](../commit/7643e6bf78f9d0a886f393e3da974525b0bb21a1#diff-3)]
