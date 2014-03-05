@@ -3,7 +3,7 @@ I know you would like to see how it looks before installing so there are [screen
 
 
 ### Project Goals:
-* Provide me with a through learning experience with PHP (I would say that was accomplished, but you be the judge)
+* Provide me with a thorough learning experience with PHP (I would say that was accomplished, but you be the judge)
 * Provide a full featured open source web based scanner suitable for use in a professional use environment
  + Obviously that allows you to scan from your smart phone
  + Would this require a fancy user name and login system
