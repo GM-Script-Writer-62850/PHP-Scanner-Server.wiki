@@ -11,7 +11,7 @@ There is also some useful info on the 1st post such as enabling simple scan acro
 * Add second line to scanimage crash warnings when configuring the scanner(s) [[commit](../commit/0b239949e75d567087a42269e8d9fa0dea897882#index-php-P4)]
 * Add server side printing feature (See [Issue #4](../issues/4)), this needs testing enable it on line 12 of ``config.ini`` [[commit](../commit/c009dbaae29aba5791e86afbda5119bf49222104), [commit](../commit/1ef89b563c9cf1073d68215b9c99b1d537a8ceb9#diff-3)]
 * Move settings from ``config.php`` to ``config.ini`` I think this would be a good idea moving forward. People are probably more used to editing ini files than php ones [[commit](../commit/1ef89b563c9cf1073d68215b9c99b1d537a8ceb9)]
-* Update checker should check config.ini instead of README as it is a smaller file and more easily processed
+* Update checker should check ``config.ini`` instead of ``README`` as it is a smaller file and more easily processed
 
 [PHP Scanner Server 1.3-11](http://www.mediafire.com/?bna3sg5gmdl2it7) ([commit](../commit/0b8ff97c1aea26ebd4e1b56043170317b69f6d5b))
 * Make ruler respect orientation [[commit](../commit/dfc32f7d0217899f4dcfc2302356b9444acaddc5)]
