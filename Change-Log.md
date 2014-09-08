@@ -9,7 +9,8 @@ There is also some useful info on the 1st post such as enabling simple scan acro
 * Adjust width of the save settings's name input field to make it fit on one line [[commit](../commit/0b239949e75d567087a42269e8d9fa0dea897882#diff-1)]
 * Fix typo in warning message resulting in incorrect font style (networked usb scanners) [[commit](../commit/0b239949e75d567087a42269e8d9fa0dea897882#index-php-P15)]
 * Add second line to scanimage crash warnings when configuring the scanner(s) [[commit](../commit/0b239949e75d567087a42269e8d9fa0dea897882#index-php-P4)]
-* Add server side printing feature (See [Issue #4](../issues/4)), this needs testing enable it on line 12 of config.php [[commit](../commit/c009dbaae29aba5791e86afbda5119bf49222104)]
+* Add server side printing feature (See [Issue #4](../issues/4)), this needs testing enable it on line 12 of ``config.ini`` [[commit](../commit/c009dbaae29aba5791e86afbda5119bf49222104)]
+* Move settings from ``config.php`` to ``config.ini`` I think this would be a good idea moving forward. People are probably more used to editing ini files than php ones
 
 [PHP Scanner Server 1.3-11](http://www.mediafire.com/?bna3sg5gmdl2it7) ([commit](../commit/0b8ff97c1aea26ebd4e1b56043170317b69f6d5b))
 * Make ruler respect orientation [[commit](../commit/dfc32f7d0217899f4dcfc2302356b9444acaddc5)]
