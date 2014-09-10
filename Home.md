@@ -75,6 +75,12 @@ Can be disabled at the top of [config.php](blob/master/config.php#L3)
  + Can be disabled at the top of [config.php](blob/master/config.php#L5)
 * Advertisement free (no ads)
  + Does saying "Scanned with PHP Scanner Server" in emails count as a add? (It is mainly to keep you from getting blamed for lack of fancy formating in the email)
+* Integrated Printer (as of 1.4-11)
+ + Generated server side and upload support
+ + Offer all options provided by the printer(double sided, input tray, color, etc.)
+ + Print raw text
+ + Make it possible to print from mobile devices (phone/tablet)
+ + Provide workaround for the hell that is cross platform printer sharing
 
 ### Notes
 
