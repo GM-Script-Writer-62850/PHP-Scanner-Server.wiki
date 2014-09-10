@@ -11,6 +11,7 @@ I know you would like to see how it looks before installing so there are [screen
  + Flatbed scanning in batch mode with prompt to continue is not feasible as far I am aware
 * Include basic to moderate image editing for scans
 * Make similar software (both proprietary and open-source) look incomplete by comparison
+* Reduce the number of times a day you get the joy of dealing with people and "i can't print" issues.
 
 ### Features:
 * Easy to install
