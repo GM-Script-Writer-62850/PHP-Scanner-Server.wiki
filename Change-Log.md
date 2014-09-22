@@ -12,6 +12,7 @@ There is also some useful info on the 1st post such as enabling simple scan acro
 * Add server side printing feature (See [Issue #4](../issues/4)), this needs testing enable it on line 12 of ``config.ini`` [[commit](../commit/c009dbaae29aba5791e86afbda5119bf49222104), [commit](../commit/1ef89b563c9cf1073d68215b9c99b1d537a8ceb9#diff-3), [commit](../commit/b6493ea92d90333560e1c6fe1be666d726e9f8b1), [commit](../commit/5ebffacbb1d9c22c60c9782b0d5e5d8ec17e63fb), [commit](../commit/262fd26e11a5fff10907f871afff86f4abdb4f94), [commit](../commit/892c6a173443d24d839e560926248a8b260eab26)]
 * Move settings from ``config.php`` to ``config.ini`` I think this would be a good idea moving forward. People are probably more used to editing ini files than php ones [[commit](../commit/1ef89b563c9cf1073d68215b9c99b1d537a8ceb9)]
 * Update checker should check ``config.ini`` instead of ``README`` as it is a smaller file and more easily processed [[commit](../commit/b6493ea92d90333560e1c6fe1be666d726e9f8b1)]
+* Don't assume scanners have a source paramater, Issue #20 [[commit](../commit/6068bd3248f36a011baae8622f2aa4e75b16dc5e) and [commit](../commit/198b3eeef14e974dd686b01d558b6efc7a298312)]
 
 [PHP Scanner Server 1.3-11](http://www.mediafire.com/?bna3sg5gmdl2it7) ([commit](../commit/0b8ff97c1aea26ebd4e1b56043170317b69f6d5b))
 * Make ruler respect orientation [[commit](../commit/dfc32f7d0217899f4dcfc2302356b9444acaddc5)]
