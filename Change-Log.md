@@ -14,6 +14,9 @@ There is also some useful info on the 1st post such as enabling simple scan acro
 * Update checker should check ``config.ini`` instead of ``README`` as it is a smaller file and more easily processed [[commit](../commit/b6493ea92d90333560e1c6fe1be666d726e9f8b1)]
 * Don't assume scanners have a source parameter [[commit](../commit/6068bd3248f36a011baae8622f2aa4e75b16dc5e) and [commit](../commit/198b3eeef14e974dd686b01d558b6efc7a298312)]
 * Fix scan orientation option (setting to landscape did nothing) [[commit](../commit/20f7b8be025a1b23e9b2a3abc802f42ff2b60558)]
+* Don't waste time listing all scanners when i only need the options for a single scanner [[commit](../commit/05f91c972ae4803aa93923c6bd88a9f172865c89)]
+* Just cause scanimage did not crash does not mean it got the required info, check for error message [[commit](../commit/05f91c972ae4803aa93923c6bd88a9f172865c89)]
+ + See new lines 608-612
 
 [PHP Scanner Server 1.3-11](http://www.mediafire.com/?bna3sg5gmdl2it7) ([commit](../commit/0b8ff97c1aea26ebd4e1b56043170317b69f6d5b))
 * Make ruler respect orientation [[commit](../commit/dfc32f7d0217899f4dcfc2302356b9444acaddc5)]
