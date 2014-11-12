@@ -20,6 +20,7 @@ There is also some useful info on the 1st post such as enabling simple scan acro
 * Various touch-ups [[commit](../commit/9f128ab6e5acab1da40cc2914325085d9dd2d249)]
  + Spelling/grammar/typo fixes
  + Add config option to change home page (in case someone want the printer to be the main feature)
+ + Add Option to remove scanners from the server (not system wide)
 
 [PHP Scanner Server 1.3-11](http://www.mediafire.com/?bna3sg5gmdl2it7) ([commit](../commit/0b8ff97c1aea26ebd4e1b56043170317b69f6d5b))
 * Make ruler respect orientation [[commit](../commit/dfc32f7d0217899f4dcfc2302356b9444acaddc5)]
