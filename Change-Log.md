@@ -21,6 +21,9 @@ There is also some useful info on the 1st post such as enabling simple scan acro
  + Spelling/grammar/typo fixes
  + Add config option to change home page (in case someone want the printer to be the main feature)
  + Add Option to remove scanners from the server (not system wide)
+* Add option to set a location for each printer [[commit](../commit/2e484d86f87870d03f73f43aed004b4f57a871e8)]
+ + Can be used for any custom note
+ + You will need to rescan for printers, and the format of the printers.json file has bee changed
 
 [PHP Scanner Server 1.3-11](http://www.mediafire.com/?bna3sg5gmdl2it7) ([commit](../commit/0b8ff97c1aea26ebd4e1b56043170317b69f6d5b))
 * Make ruler respect orientation [[commit](../commit/dfc32f7d0217899f4dcfc2302356b9444acaddc5)]
