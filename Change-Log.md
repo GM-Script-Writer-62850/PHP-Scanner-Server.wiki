@@ -17,11 +17,11 @@ There is also some useful info on the 1st post such as enabling simple scan acro
 * Don't waste time listing all scanners when i only need the options for a single scanner [[commit](../commit/05f91c972ae4803aa93923c6bd88a9f172865c89)]
 * Just cause scanimage did not crash does not mean it got the required info, check for error message [[commit](../commit/05f91c972ae4803aa93923c6bd88a9f172865c89)]
  + See new lines 608-612
-* Various touch-ups [[commit](../commit/9f128ab6e5acab1da40cc2914325085d9dd2d249), [commit](../commit/f6ed11b6848d19317c2c3c581caca80489cb23db)]
+* Various touch-ups [[commit](../commit/9f128ab6e5acab1da40cc2914325085d9dd2d249)]
  + Spelling/grammar/typo fixes
  + Add config option to change home page (in case someone want the printer to be the main feature)
  + Add Option to remove scanners from the server (not system wide)
-* Add option to set a location for each printer [[commit](../commit/2e484d86f87870d03f73f43aed004b4f57a871e8)]
+* Add option to set a location for each printer [[commit](../commit/2e484d86f87870d03f73f43aed004b4f57a871e8) and [commit](../commit/f6ed11b6848d19317c2c3c581caca80489cb23db)]
  + Can be used for any custom note
  + You will need to rescan for printers, as the format of the `printers.json` file has been changed
 
