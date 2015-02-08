@@ -31,6 +31,7 @@ There is also some useful info on the 1st post such as enabling simple scan acro
  + Some old scanners have issues with USB3 XHCI settings, mention this so people are not [doing this](http://dc467.4shared.com/img/GuhWxvJg/s3/keyboard-smash-o.gif)
 * Add negative option to the color menu in the image editor [[commit](../commit/fd5c945d3f3492919f94d97f6b23b6ecc07986ad)]
 * Disable printing page buttons if printers have not been detected [[commit](../commit/fd5c945d3f3492919f94d97f6b23b6ecc07986ad#diff-2)]
+* Fix issues that resulted in the flatbed scanner's resolution being limited to the scanner's ADF resolution [[commit](../commit/e485bb4905ecd986e1693364964356701936b100#diff-828e0013b8f3bc1bb22b4f57172b019d)]
 
 [PHP Scanner Server 1.3-11](http://www.mediafire.com/?bna3sg5gmdl2it7) ([commit](../commit/0b8ff97c1aea26ebd4e1b56043170317b69f6d5b))
 * Make ruler respect orientation [[commit](../commit/dfc32f7d0217899f4dcfc2302356b9444acaddc5)]
