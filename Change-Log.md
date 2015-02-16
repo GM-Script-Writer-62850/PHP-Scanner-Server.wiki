@@ -4,7 +4,8 @@ You are welcome to look through them.<br/>
 There is also some useful info on the 1st post such as enabling simple scan across your network.<br/>
 **Easy to use installers and a updater are on the [Downloads](./Downloads) page**
 
-[PHP Scanner Server NEXT](../archive/master.tar.gz)
+<!--[PHP Scanner Server NEXT](../archive/master.tar.gz)-->
+[PHP Scanner Server 1.4-13](http://www.mediafire.com/?u9f31r828ac78ow) ([commit](../commit/ab27d884887b608db55b667585630ec4bcba6d66))
 * README touch-ups [[commit](../commit/8e3fff55bf8d5316089f282b2e563ceb7a206045), [commit](../commit/34b9bc9469af22d54bc8d370651c3ff67568716f)]
 * Adjust width of the save settings's name input field to make it fit on one line [[commit](../commit/0b239949e75d567087a42269e8d9fa0dea897882#diff-1)]
 * Fix typo in warning message resulting in incorrect font style (networked usb scanners) [[commit](../commit/0b239949e75d567087a42269e8d9fa0dea897882#index-php-P15)]
