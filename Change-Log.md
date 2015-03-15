@@ -5,7 +5,7 @@ There is also some useful info on the 1st post such as enabling simple scan acro
 **Easy to use installers and a updater are on the [Downloads](./Downloads) page**
 
 [PHP Scanner Server NEXT](../archive/master.tar.gz)
-* Fix PDF download [commit](../commit/d56f60200051b2f31813f3937e8578c5ec737493)
+* Fix PDF download [[commit](../commit/d56f60200051b2f31813f3937e8578c5ec737493)]
 
 [PHP Scanner Server 1.4-13](http://www.mediafire.com/?u9f31r828ac78ow) ([commit](../commit/ab27d884887b608db55b667585630ec4bcba6d66))
 * README touch-ups [[commit](../commit/8e3fff55bf8d5316089f282b2e563ceb7a206045), [commit](../commit/34b9bc9469af22d54bc8d370651c3ff67568716f)]
