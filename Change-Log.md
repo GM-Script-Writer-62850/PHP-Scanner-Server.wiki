@@ -6,7 +6,7 @@ There is also some useful info on the 1st post such as enabling simple scan acro
 
 [PHP Scanner Server NEXT](../archive/master.tar.gz)
 * Fix PDF download [[commit](../commit/d56f60200051b2f31813f3937e8578c5ec737493), [commit](../commit/e30a5b08c1278622463554e92a23cc88c73ff547)]
-* Fix HTML injection volubility [[commit](../commit/7fcbd126c1766bc1e362399181e17ad846d037bc), [commit](../commit/2e7ce1ede797c812d503233df8ac7933f95c99e9), [commit](../commit/247c49cd6b5d6c4a34f1df025cef5cf03afdbb52)]
+* Fix HTML injection volubility [[commit](../commit/7fcbd126c1766bc1e362399181e17ad846d037bc), [commit](../commit/2e7ce1ede797c812d503233df8ac7933f95c99e9), [commit](../commit/247c49cd6b5d6c4a34f1df025cef5cf03afdbb52), [commit](../commit/514ab34fd487d05f36e4dcf8b0aaf202c0a5a612)]
 * Make scanner settings fill out save field blank [[commit](../commit/7fcbd126c1766bc1e362399181e17ad846d037bc), [commit](../commit/a6632522425cbbdcd064330c3b1b6f21922c15c1)]
 
 [PHP Scanner Server 1.4-13](http://www.mediafire.com/?u9f31r828ac78ow) ([commit](../commit/ab27d884887b608db55b667585630ec4bcba6d66))
