@@ -4,9 +4,9 @@ You are welcome to look through them.<br/>
 There is also some useful info on the 1st post such as enabling simple scan across your network.<br/>
 **Easy to use installers and a updater are on the [Downloads](./Downloads) page**
 [PHP Scanner Server NEXT](../archive/master.tar.gz)
-* Fix some spelling errors in README ([commit](../commit/2cb64593b46f624c8dd180e1a261840f4ee3cf18))
-* Enable user to change raw scan format, see [Issue #23](../issues/23) ([commit](../commit/2cb64593b46f624c8dd180e1a261840f4ee3cf18))
-* Fix udev rule maker script ([commit](commit/b927384d0e626e5b633bda32e1a0d5a7eecf4c3b))
+* Fix some spelling errors in README [[commit](../commit/2cb64593b46f624c8dd180e1a261840f4ee3cf18)]
+* Enable user to change raw scan format, see [Issue #23](../issues/23) [[commit](../commit/2cb64593b46f624c8dd180e1a261840f4ee3cf18)]
+* Fix udev rule maker script [[commit](commit/b927384d0e626e5b633bda32e1a0d5a7eecf4c3b)]
 
 [PHP Scanner Server 1.4-15](http://www.mediafire.com/?0b761fizi817tuc) ([commit](../commit/5310010146efcb7013b152ca3f281f3e7fb8bc5a))
 * Fix PDF download [[commit](../commit/d56f60200051b2f31813f3937e8578c5ec737493), [commit](../commit/e30a5b08c1278622463554e92a23cc88c73ff547)]
