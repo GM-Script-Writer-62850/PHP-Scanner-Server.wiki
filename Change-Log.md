@@ -10,6 +10,8 @@ There is also some useful info on the 1st post such as enabling simple scan acro
 * Fix udev rule maker script [[commit](../commit/b927384d0e626e5b633bda32e1a0d5a7eecf4c3b)]
 * Add message field to email [[commit](../commit/fed83c1bfadec00c6b196612d0db90595968972c)]
  + Also has a minor fix to suppress a error message resulting from bad scanner data
+* Sort scans by date not file name [not yet committed]
+* Separate thumbnails from scans in the back end [not yet committed]
 
 [PHP Scanner Server 1.4-15](http://www.mediafire.com/?0b761fizi817tuc) ([commit](../commit/5310010146efcb7013b152ca3f281f3e7fb8bc5a))
 * Fix PDF download [[commit](../commit/d56f60200051b2f31813f3937e8578c5ec737493), [commit](../commit/e30a5b08c1278622463554e92a23cc88c73ff547)]
