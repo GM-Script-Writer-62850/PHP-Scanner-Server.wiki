@@ -17,6 +17,7 @@ There is also some useful info on the 1st post such as enabling simple scan acro
 * Cleanup a couple things
  + [HTML fix](../commit/c1cc619039c83c8b4c02e5bb41eba5ea5b0c3159)
  + [Delete junk lines](/commit/bd33acb2390330cfff7e7cd52d030b9f0e34d587)
+* Easy installers have been updated to several fix issues
 
 [PHP Scanner Server 1.4-15](http://www.mediafire.com/?0b761fizi817tuc) ([commit](../commit/5310010146efcb7013b152ca3f281f3e7fb8bc5a))
 * Fix PDF download [[commit](../commit/d56f60200051b2f31813f3937e8578c5ec737493), [commit](../commit/e30a5b08c1278622463554e92a23cc88c73ff547)]
