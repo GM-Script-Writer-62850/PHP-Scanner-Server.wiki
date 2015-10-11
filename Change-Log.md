@@ -13,6 +13,9 @@ There is also some useful info on the 1st post such as enabling simple scan acro
  + Also has a minor fix to suppress a error message resulting from bad scanner data
 * Sort scans by date not file name [[commit](../commit/405aa9e6c047b06d0762b7dd068cee6fd595b4b3)]
 * Separate thumbnails from scans in the back end [[commit](../commit/405aa9e6c047b06d0762b7dd068cee6fd595b4b3#diff-12)]
+ + Preview images are now in scans/thumb
+ + Scans are now in scans/file
+ + Files will be moved after this update automatically
 * Verify that `shell_exec` is enabled [[commit](../commit/405aa9e6c047b06d0762b7dd068cee6fd595b4b3#diff-828e0013b8f3bc1bb22b4f57172b019dR342)]
 * Cleanup a couple things
  + [HTML fix](../commit/c1cc619039c83c8b4c02e5bb41eba5ea5b0c3159)
