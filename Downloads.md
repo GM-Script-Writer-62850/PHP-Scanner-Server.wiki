@@ -1,7 +1,7 @@
 ### Easy Installers
 Installers have been updated for apache 2.4 <sup>2013-8-2 (YYYY-M-D)</sup><br/>
 1.21KB [updater.zip](http://www.mediafire.com/?v8cbhb1np11h175) - Run this bash script to update a existing install of PHP Scanner Server (Should work on any install)<br/>
-1.87KB [install_git_version.zip](http://www.mediafire.com/?57tx07vagal91wm) - Run this bash script via terminal to install the latest version of PHP-Server-Scanner from github - https://www.youtube.com/watch?v=EO2SPtJeYPs <b>Including dev versions</b><br/>
+1.87KB [install_git_version.zip](http://www.mediafire.com/?57tx07vagal91wm) ([Video Install](https://www.youtube.com/watch?v=EO2SPtJeYPs)) - Run this bash script via terminal to install the latest version of PHP-Server-Scanner <b>(Including dev versions)</b><br/>
 1.67KB [install.zip](http://www.mediafire.com/?yovy7ldsriyhz6i) - Run this bash script via terminal to install PHP-Server-Scanner (Version >= 3.1-1) on *ubuntu (for the lazy)<br/>
 1.00KB [install.zip](/downloads/GM-Script-Writer-62850/PHP-Scanner-Server/install.zip) - Run this bash script via terminal to install PHP-Server-Scanner (Version < 3.1-1) on *ubuntu (for the lazy)<br/>
 <b>PHP Scanner Server 1.3-7 <sup>Only 1.3-7</sup> makes use of the rewrite module to enable this run this command</b><br/>``sudo ln -s ../mods-available/rewrite.load /etc/apache2/mods-enabled/ && sudo service restart``
