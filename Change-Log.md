@@ -12,7 +12,7 @@ There is also some useful info on the 1st post such as enabling simple scan acro
 * Add message field to email [[commit](../commit/fed83c1bfadec00c6b196612d0db90595968972c)]
  + Also has a minor fix to suppress a error message resulting from bad scanner data
 * Sort scans by date not file name [[commit](../commit/405aa9e6c047b06d0762b7dd068cee6fd595b4b3)]
-* Separate thumbnails from scans in the back end [[commit](../commit/405aa9e6c047b06d0762b7dd068cee6fd595b4b3#diff-12)]
+* **Separate thumbnails from scans in the back end** [[commit](../commit/405aa9e6c047b06d0762b7dd068cee6fd595b4b3#diff-12)]
  + Preview images are now in scans/thumb
  + Scans are now in scans/file
  + Files will be moved after this update automatically
