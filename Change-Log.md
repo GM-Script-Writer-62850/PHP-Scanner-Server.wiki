@@ -3,16 +3,17 @@ All release notes are prior to 1.2-9 are in a thread at [ubuntuforums.org](http:
 You are welcome to look through them.<br/>
 There is also some useful info on the 1st post such as enabling simple scan across your network.<br/>
 **Easy to use installers and a updater are on the [Downloads](./Downloads) page**
-[PHP Scanner Server NEXT](../archive/master.tar.gz)
+[PHP Scanner Server 1.15-16](../archive/master.tar.gz)
+<!--https://www.mediafire.com/?gavjazni190bcwx-->
 * Fix some spelling errors in README [[commit](../commit/2cb64593b46f624c8dd180e1a261840f4ee3cf18)]
 * Enable user to change raw scan format, see [Issue #23](../issues/23) [[commit](../commit/2cb64593b46f624c8dd180e1a261840f4ee3cf18)]
  + This is enabled from [config.ini](../blob/master/config.ini#L14-L15)
 * Fix udev rule maker script [[commit](../commit/b927384d0e626e5b633bda32e1a0d5a7eecf4c3b)]
 * Add message field to email [[commit](../commit/fed83c1bfadec00c6b196612d0db90595968972c)]
  + Also has a minor fix to suppress a error message resulting from bad scanner data
-* Sort scans by date not file name [not yet committed]
-* Separate thumbnails from scans in the back end [not yet committed]
-* Verify that `shell_exec` is enabled [not yet committed]
+* Sort scans by date not file name [[commit](../commit/405aa9e6c047b06d0762b7dd068cee6fd595b4b3)]
+* Separate thumbnails from scans in the back end [[commit](../commit/405aa9e6c047b06d0762b7dd068cee6fd595b4b3#diff-12)]
+* Verify that `shell_exec` is enabled [[commit](../commit/405aa9e6c047b06d0762b7dd068cee6fd595b4b3)]
 
 [PHP Scanner Server 1.4-15](http://www.mediafire.com/?0b761fizi817tuc) ([commit](../commit/5310010146efcb7013b152ca3f281f3e7fb8bc5a))
 * Fix PDF download [[commit](../commit/d56f60200051b2f31813f3937e8578c5ec737493), [commit](../commit/e30a5b08c1278622463554e92a23cc88c73ff547)]
