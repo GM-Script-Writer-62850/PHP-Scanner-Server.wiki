@@ -3,7 +3,9 @@ All release notes are prior to 1.2-9 are in a thread at [ubuntuforums.org](http:
 You are welcome to look through them.<br/>
 There is also some useful info on the 1st post such as enabling simple scan across your network.<br/>
 **Easy to use installers and a updater are on the [Downloads](./Downloads) page**
-<!--[[PHP Scanner Server NEXT]](../archive/master.tar.gz)-->
+[PHP Scanner Server NEXT](../archive/master.tar.gz)
+* Add GUI for making udev rules for scanners [[commit](../commit/c100309ebcc4f2528f07a929293993292f93873a)]
+
 [PHP Scanner Server 1.15-16](http://www.mediafire.com/?n4r6qgp269vu2nr) [[commit](../commit/405aa9e6c047b06d0762b7dd068cee6fd595b4b3)]
 * Fix some spelling errors in README [[commit](../commit/2cb64593b46f624c8dd180e1a261840f4ee3cf18)]
 * Enable user to change raw scan format, see [Issue #23](../issues/23) [[commit](../commit/2cb64593b46f624c8dd180e1a261840f4ee3cf18)]
