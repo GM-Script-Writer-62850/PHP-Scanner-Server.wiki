@@ -6,6 +6,7 @@ There is also some useful info on the 1st post such as enabling simple scan acro
 
 [PHP Scanner Server NEXT](../archive/master.tar.gz)
 * Add GUI for making udev rules for scanners [[commit](../commit/c100309ebcc4f2528f07a929293993292f93873a), [commit](../commit/9f827449c173ce12d77a88f4a25e98830225dba3)]
+* Fix error in error handling code [[commit](../commit/c9efbf8db96386a1c03eeb512ca0593cfee787c3)]
 
 [PHP Scanner Server 1.15-16](http://www.mediafire.com/?n4r6qgp269vu2nr) [[commit](../commit/405aa9e6c047b06d0762b7dd068cee6fd595b4b3)]
 * Fix some spelling errors in README [[commit](../commit/2cb64593b46f624c8dd180e1a261840f4ee3cf18)]
