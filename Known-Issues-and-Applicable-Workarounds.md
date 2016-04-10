@@ -1,6 +1,6 @@
 A 'SANE' issue is a upstream issue, possibly with the driver
 
-1. In Ubuntu 14.04 (Trusty) saneimage crashes a awful lot especially wen trying to use a scanner over the network
+1. In Ubuntu 14.04 (Trusty) saneimage crashes a awful lot especially when trying to use a scanner over the network
  + This seems to have been fixed in Ubuntu 14.10 (Utopic)
  + I have here the Utopic deb files necessary for trusty and a easy to use install script for them - https://www.mediafire.com/?iq2s6qaw9y4slcs
  + Adding this PPA will fix the network scanning issues
