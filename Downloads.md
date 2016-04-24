@@ -1,7 +1,7 @@
 ### Easy Installers
 Installers have been updated for apache 2.4 <sup>2013-8-2 (YYYY-M-D)</sup><br/>
 Installers have been updated with bug fixes <sup>2015-10-11 (YYYY-M-D)</sup><br/>
-Installers have been updated for Ubuntu 16.04 <sup>2016-11-24 (YYYY-M-D)</sup><br/>
+Installers have been updated for Ubuntu 16.04 <sup>2016-5-24 (YYYY-M-D)</sup><br/>
 1.21KB [updater.zip](http://www.mediafire.com/?v8cbhb1np11h175) - Run this bash script to update a existing install of PHP Scanner Server (Should work on any install)<br/>
 1.87KB [install_git_version.zip](http://www.mediafire.com/?lp60ky6wymf0ydy) ([Video Install](https://www.youtube.com/watch?v=EO2SPtJeYPs)) - Run this bash script via terminal to install the latest version of PHP-Server-Scanner <b>(Including dev versions)</b><br/>
 1.67KB [install.zip](http://www.mediafire.com/?xordc1409ladadr) ([Video Install](https://www.youtube.com/watch?v=EzJxny3EM-w)) - Run this bash script via terminal to install PHP-Server-Scanner (Version >= 3.1-1) on *ubuntu (for the lazy)<br/>
