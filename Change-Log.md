@@ -9,6 +9,7 @@ There is also some useful info on the 1st post such as enabling simple scan acro
 * Fix error in error handling code [[commit](../commit/c9efbf8db96386a1c03eeb512ca0593cfee787c3)]
 * Add support for more tesseract language files [[commit](../commit/99ec3e932eae38d686c61f8b882db7c0cd2b4cc7##diff-3)]
 * Update README file for Ubuntu 16.04 [[commit](../commit/99ec3e932eae38d686c61f8b882db7c0cd2b4cc7#diff-0)]
+* Prevent I/O error resulting for asking for data from remote server too fast [[commit](../commit/e5f25c8e8c3ad8e86ace0902fb1c24f9e72265c9)]
 
 [PHP Scanner Server 1.15-16](http://www.mediafire.com/?n4r6qgp269vu2nr) [[commit](../commit/405aa9e6c047b06d0762b7dd068cee6fd595b4b3)]
 * Fix some spelling errors in README [[commit](../commit/2cb64593b46f624c8dd180e1a261840f4ee3cf18)]
