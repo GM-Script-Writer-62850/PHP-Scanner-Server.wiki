@@ -1,7 +1,7 @@
 On the linux system sharing the scanner we need to have a static IP address<br>
 **A static address should be set to one that will not be given by the DHCP server**<br>
 There are lots of ways to do this, I will let you look that up 
-* Rasbian Jessie does this in a non standard way using `/etc/dhcpcd.conf` and on that note you don't want to use Rasbian Wheezy for this, the version of sane-utils it has is affected by a bug that makes faults happen frequently with network scanning, so upgrade 1st.
+* Rasbian Jessie does this in a non standard way using `/etc/dhcpcd.conf` and on that note you don't want to use Rasbian Wheezy for this, the version of `sane-utils` it has is affected by a bug that makes segfaults happen frequently with network scanning, so upgrade 1st.
 * You can have your router assign a static address to any system based on it's MAC address (if your firmware has that option)
 
 Now that that is out of the way edit the `/etc/default/saned` file.<br>
