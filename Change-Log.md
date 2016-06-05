@@ -12,6 +12,8 @@ There is also some useful info on the 1st post such as enabling simple scan acro
 * Prevent I/O error resulting for asking for data from remote server too fast [[commit](../commit/e5f25c8e8c3ad8e86ace0902fb1c24f9e72265c9)]
 * Fix error with document feeder scanning [[commit](../commit/ff04f8a3b18483176ab93c5588c0e14280ce005c)]
 * Make color options (output mode) display as more human friendly names in the printing options
+* Make duplex options display as more human friendly names
+* Fix Duplex options in scanner options, should show Yes/No not True/False
 * Add option to the age filter on the Scanned Files page to filter by the scanner used to make the file
 
 [PHP Scanner Server 1.15-16](http://www.mediafire.com/?n4r6qgp269vu2nr) [[commit](../commit/405aa9e6c047b06d0762b7dd068cee6fd595b4b3)]
