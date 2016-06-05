@@ -4,7 +4,7 @@ You are welcome to look through them.<br/>
 There is also some useful info on the 1st post such as enabling simple scan across your network (The scanner server will see shared scanners setup like that).<br/>
 **Easy to use installers and a updater are on the [Downloads](./Downloads) page**
 
-[PHP Scanner Server 1.16-17](../archive/master.tar.gz) [[commit](../commit/27f3108d4765e37dd7636e3a649417d6da333096),[commit](../commit/ae78326afe2a67ef6cac67e5394f7ffc942e0614)]
+[PHP Scanner Server 1.16-17](../archive/master.tar.gz) [[commit](../commit/27f3108d4765e37dd7636e3a649417d6da333096), [commit](../commit/ae78326afe2a67ef6cac67e5394f7ffc942e0614)]
 * Add GUI for making udev rules for scanners [[commit](../commit/c100309ebcc4f2528f07a929293993292f93873a), [commit](../commit/9f827449c173ce12d77a88f4a25e98830225dba3)]
 * Fix error in error handling code [[commit](../commit/c9efbf8db96386a1c03eeb512ca0593cfee787c3)]
 * Add support for more tesseract language files [[commit](../commit/99ec3e932eae38d686c61f8b882db7c0cd2b4cc7##diff-3)]
