@@ -14,4 +14,5 @@ You can use a raspberry pi to share the scanner via saned to turn it into a wifi
 ![Pi Wifi Scanner Diagram](https://i.imgur.com/Ky43tbp.png)<br>
 There is no limit to the number of scanners you can share like this
 <br>
-If you use a raspberry pi as the server in a standard setup you will need a larger SD card for storing scans and the OCR feature will be quite slow, but if the pi is just doing a saned share you can easily get by with a 2GB or 4GB card, again see <a href="./Adding-Remote-Scanners">Adding Remote Scanners</a> for adding the scanner
+If you use a raspberry pi as the server in a standard setup you will need a larger SD card for storing scans and the OCR feature will be quite slow, but if the pi is just doing a saned share you can easily get by with a 2GB or 4GB card, again see <a href="./Adding-Remote-Scanners">Adding Remote Scanners</a> for adding the scanner<br>
+Of course you can combine any method of attaching scanners, you are not limited to only one method or scanner
