@@ -13,6 +13,7 @@ PHP Scanner Server 1.16-18 [commit pending]
 * Update View page for control icon changes
 * Detect ImageMagick policy restriction error and add link to error message for more info
 * Printer notifications now have tool tip that shows the command used (not the fancy kind, just a basic title attribute)
+* Fix PHP Information page styling
 
 [PHP Scanner Server 1.16-17](https://www.mediafire.com/?d77hqva8olvaeod) [[commit](../commit/27f3108d4765e37dd7636e3a649417d6da333096), [commit](../commit/ae78326afe2a67ef6cac67e5394f7ffc942e0614), [commit](../commit/82f8f9534c8875dcfdcc1f0189811cc0bbc265b0)]
 * Add GUI for making udev rules for scanners [[commit](../commit/c100309ebcc4f2528f07a929293993292f93873a), [commit](../commit/9f827449c173ce12d77a88f4a25e98830225dba3)]
