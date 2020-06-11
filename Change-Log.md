@@ -4,6 +4,16 @@ You are welcome to look through them.<br/>
 There is also some useful info on the 1st post such as enabling simple scan across your network (The scanner server will see shared scanners setup like that).<br/>
 **Easy to use installers and a updater are on the [Downloads](./Downloads) page**
 <!--[PHP Scanner Server NEXT](../archive/master.tar.gz)-->
+PHP Scanner Server 1.16-18 [commit pending]
+* Fix convert to text on edit page (how was this not a known issue???)
+* Non-integrated Printer changes
+  - Fix chrome browser support (print page instantly closes)
+  - Force image to not exceed page width (still allows vertical overflow)
+* Delete temporary file when editing
+* Update View page for control icon changes
+* Detect ImageMagick policy restriction error and add link to error message for more info
+* Printer notifications now have tool tip that shows the command used (not the fancy kind, just a basic title attribute)
+
 [PHP Scanner Server 1.16-17](https://www.mediafire.com/?d77hqva8olvaeod) [[commit](../commit/27f3108d4765e37dd7636e3a649417d6da333096), [commit](../commit/ae78326afe2a67ef6cac67e5394f7ffc942e0614), [commit](../commit/82f8f9534c8875dcfdcc1f0189811cc0bbc265b0)]
 * Add GUI for making udev rules for scanners [[commit](../commit/c100309ebcc4f2528f07a929293993292f93873a), [commit](../commit/9f827449c173ce12d77a88f4a25e98830225dba3)]
 * Fix error in error handling code [[commit](../commit/c9efbf8db96386a1c03eeb512ca0593cfee787c3)]
@@ -219,7 +229,7 @@ There is also some useful info on the 1st post such as enabling simple scan acro
 * Add links to the wiki to the release notes page
 * Redo ``download.php``, that thing was a mess
 * Added error pages (404 and 403)
- + You can enable more other error pages in [.htaccess](../blob/master/.htaccess), just uncomment them (hope you like cats)<br>included alternatives to thre 404/403 error pages
+ + You can enable more other error pages in [.htaccess](../blob/master/.htaccess), just uncomment them (hope you like cats)<br>included alternatives to the 404/403 error pages
 * Add a redirect for /favicon.ico via .htaccess
  + To make it work run:
 ```
