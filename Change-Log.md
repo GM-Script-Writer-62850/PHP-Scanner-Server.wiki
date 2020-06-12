@@ -18,7 +18,7 @@ PHP Scanner Server 1.16-18 [commit pending]
 * Fix more spelling errors
 * Add option in config.ini to force users to use the integrated printer
   - This can be circumvented by using the mouse wheel to click the button on single files
-* Add option in config.ini to apply a workaround for [issue #46](../issues/46)
+* Add option in config.ini to apply a workaround for strange integrated printing behavior on Debian Buster [issue #46](../issues/46)
 
 [PHP Scanner Server 1.16-17](https://www.mediafire.com/?d77hqva8olvaeod) [[commit](../commit/27f3108d4765e37dd7636e3a649417d6da333096), [commit](../commit/ae78326afe2a67ef6cac67e5394f7ffc942e0614), [commit](../commit/82f8f9534c8875dcfdcc1f0189811cc0bbc265b0)]
 * Add GUI for making udev rules for scanners [[commit](../commit/c100309ebcc4f2528f07a929293993292f93873a), [commit](../commit/9f827449c173ce12d77a88f4a25e98830225dba3)]
