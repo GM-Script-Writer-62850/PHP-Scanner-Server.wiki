@@ -23,6 +23,11 @@ PHP Scanner Server 1.7-18 [commit pending]
 * Minor adjustment to styling for the print/pdf download dialog
 * Change ways file names are checked when loading the 'Scans' page for better performance
 * Fix PDF generation for tiff files (fpdf does not support that format)
+* Browser support for displaying the tiff does not exist
+  - The View button is disabled for them
+  - The Print button is disabled if the integrated printer is disabled
+  - Bulk Print will ask if you want to skip that file
+  - Bulk View will display text on the view page
 
 [PHP Scanner Server 1.6-17](https://www.mediafire.com/?d77hqva8olvaeod) [[commit](../commit/27f3108d4765e37dd7636e3a649417d6da333096), [commit](../commit/ae78326afe2a67ef6cac67e5394f7ffc942e0614), [commit](../commit/82f8f9534c8875dcfdcc1f0189811cc0bbc265b0)]
 * Add GUI for making udev rules for scanners [[commit](../commit/c100309ebcc4f2528f07a929293993292f93873a), [commit](../commit/9f827449c173ce12d77a88f4a25e98830225dba3)]
