@@ -6,7 +6,7 @@ There is also some useful info on the 1st post such as enabling simple scan acro
 [PHP Scanner Server NEXT](../archive/master.tar.gz)
 * Upgrade tesseract detection [[commit](../commit/89f7927fcc9f38f00a38c3e978f81ccc43a0dbf9), [commit](../commit/9b69261dda9c232f26f32cf47e30dd9793d4e615), [commit](../commit/e6066bb3f389a47a62905c68f133d335e3340430)]
   - Update lines numbers to edit in message
-  - Add new detection method, tesseact has a `--list-langs` option
+  - Add new detection method, tesseract has a `--list-langs` option
   - New versions of tesseract have config files in a new sub folder
   - Not having tesseract installed no longer breaks everything
 
