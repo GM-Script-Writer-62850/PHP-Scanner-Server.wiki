@@ -3,6 +3,7 @@ All release notes are prior to 1.2-9 are in a thread at [ubuntuforums.org](http:
 You are welcome to look through them.<br/>
 There is also some useful info on the 1st post such as enabling simple scan across your network (The scanner server will see shared scanners setup like that).<br/>
 **Easy to use installers and a updater are on the [Downloads](./Downloads) page**
+
 [PHP Scanner Server NEXT](../archive/master.tar.gz)
 * Upgrade tesseract detection [[commit](../commit/89f7927fcc9f38f00a38c3e978f81ccc43a0dbf9), [commit](../commit/9b69261dda9c232f26f32cf47e30dd9793d4e615), [commit](../commit/e6066bb3f389a47a62905c68f133d335e3340430)]
   - Update lines numbers to edit in message
