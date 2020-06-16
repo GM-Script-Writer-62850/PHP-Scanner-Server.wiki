@@ -4,7 +4,7 @@ You are welcome to look through them.<br/>
 There is also some useful info on the 1st post such as enabling simple scan across your network (The scanner server will see shared scanners setup like that).<br/>
 **Easy to use installers and a updater are on the [Downloads](./Downloads) page**
 <!--[PHP Scanner Server NEXT](../archive/master.tar.gz)-->
-PHP Scanner Server 1.16-18 [commit pending]
+PHP Scanner Server 1.6-18 [commit pending]
 * Fix convert to text on edit page (how was this not a known issue???)
 * Non-integrated Printer changes
   - Fix chrome browser support (print page instantly closes)
