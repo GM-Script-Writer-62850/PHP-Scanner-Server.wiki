@@ -5,11 +5,12 @@ There is also some useful info on the 1st post such as enabling simple scan acro
 **Easy to use installers and a updater are on the [Downloads](./Downloads) page**
 
 [PHP Scanner Server NEXT](../archive/master.tar.gz)
-* Upgrade tesseract detection [[commit](../commit/89f7927fcc9f38f00a38c3e978f81ccc43a0dbf9), [commit](../commit/9b69261dda9c232f26f32cf47e30dd9793d4e615), [commit](../commit/e6066bb3f389a47a62905c68f133d335e3340430)]
+* Upgrade tesseract detection [[commit](../commit/89f7927fcc9f38f00a38c3e978f81ccc43a0dbf9), [commit](../commit/9b69261dda9c232f26f32cf47e30dd9793d4e615), [commit](../commit/e6066bb3f389a47a62905c68f133d335e3340430), [commit](../commit/f68b199276cfa34db8296749d8b90a39a1286797)]
   - Update lines numbers to edit in message
   - Add new detection method, tesseract has a `--list-langs` option
   - New versions of tesseract have config files in a new sub folder
   - Not having tesseract installed no longer breaks everything
+  - tesseract-ocr is essentially optional and not required
 
 [PHP Scanner Server 1.7-18](https://www.mediafire.com/?o9daq6kkoyl6lix) [[commit](../commit/745357c6821074e0172a63bac73f81f98b080160), [commit](../commit/1dca8f8906df37edc687ee01f7227c52184344e2)]
 * Fix convert to text on edit page (how was this not a known issue???)
