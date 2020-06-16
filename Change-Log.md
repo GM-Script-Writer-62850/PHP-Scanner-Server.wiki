@@ -24,7 +24,7 @@ PHP Scanner Server 1.16-18 [commit pending]
 * Change ways file names are checked when loading the 'Scans' page for better performance
 * Fix PDF generation for tiff files (fpdf does not support that format)
 
-[PHP Scanner Server 1.16-17](https://www.mediafire.com/?d77hqva8olvaeod) [[commit](../commit/27f3108d4765e37dd7636e3a649417d6da333096), [commit](../commit/ae78326afe2a67ef6cac67e5394f7ffc942e0614), [commit](../commit/82f8f9534c8875dcfdcc1f0189811cc0bbc265b0)]
+[PHP Scanner Server 1.6-17](https://www.mediafire.com/?d77hqva8olvaeod) [[commit](../commit/27f3108d4765e37dd7636e3a649417d6da333096), [commit](../commit/ae78326afe2a67ef6cac67e5394f7ffc942e0614), [commit](../commit/82f8f9534c8875dcfdcc1f0189811cc0bbc265b0)]
 * Add GUI for making udev rules for scanners [[commit](../commit/c100309ebcc4f2528f07a929293993292f93873a), [commit](../commit/9f827449c173ce12d77a88f4a25e98830225dba3)]
 * Fix error in error handling code [[commit](../commit/c9efbf8db96386a1c03eeb512ca0593cfee787c3)]
 * Add support for more tesseract language files [[commit](../commit/99ec3e932eae38d686c61f8b882db7c0cd2b4cc7##diff-3)]
@@ -35,7 +35,7 @@ PHP Scanner Server 1.16-18 [commit pending]
 * Fix Duplex options in scanner options, should show Yes/No not True/False [[commit](../commit/27f3108d4765e37dd7636e3a649417d6da333096#diff-2)]
 * Add option to the age filter on the Scanned Files page to filter by the scanner used to make the file [[commit](../commit/27f3108d4765e37dd7636e3a649417d6da333096#diff-2)]
 
-[PHP Scanner Server 1.15-16](http://www.mediafire.com/?n4r6qgp269vu2nr) [[commit](../commit/405aa9e6c047b06d0762b7dd068cee6fd595b4b3)]
+[PHP Scanner Server 1.5-16](http://www.mediafire.com/?n4r6qgp269vu2nr) [[commit](../commit/405aa9e6c047b06d0762b7dd068cee6fd595b4b3)]
 * Fix some spelling errors in README [[commit](../commit/2cb64593b46f624c8dd180e1a261840f4ee3cf18)]
 * Enable user to change raw scan format, see [Issue #23](../issues/23) [[commit](../commit/2cb64593b46f624c8dd180e1a261840f4ee3cf18)]
  + This is enabled from [config.ini](../blob/master/config.ini#L14-L15)
