@@ -20,6 +20,8 @@ There is also some useful info on the 1st post such as enabling simple scan acro
 * Update debug console with print commands [[commit](../commit/eb36a69c204ca0567a2313714e92c5e8f0955c4f#diff-b3a14d341f1147be50536fdf9df048bf)]
 * Try to make the README file more useful since it is not 2013 anymore... [[commit](../commit/eb36a69c204ca0567a2313714e92c5e8f0955c4f#diff-c47c7c7383225ab55ff591cb59c41e6b)]
   - I should just scrap the install notes and redo them 
+* Fix embed imgur albums [[commit](../commit/40c63ac5fb141b795fd7772e8e1bb45d51cca899)]
+* Purge EOL browser support [commit pending]
 
 [PHP Scanner Server 1.7-18](https://www.mediafire.com/?o9daq6kkoyl6lix) [[commit](../commit/745357c6821074e0172a63bac73f81f98b080160), [commit](../commit/1dca8f8906df37edc687ee01f7227c52184344e2)]
 * Fix convert to text on edit page (how was this not a known issue???)
