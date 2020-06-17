@@ -13,6 +13,11 @@ There is also some useful info on the 1st post such as enabling simple scan acro
   - tesseract-ocr is essentially optional and not required
 * Add 19 languages for tesseract [[commit](../commit/b78dcfffa3fcda7a08691acb63c4e9a4470b81eb), [commit](../commit/c03df1a3a0a2e1bb45b3aafdaa38896cb0bea6fd)]
 * Correct file name for single page PDF download [[commit](../commit/fc716891eb96b95be9a8a47d65dfbbdbab50f8ba)] 
+* Use verbose output with convert commands for useful debug console data [[commit](../commit/eb36a69c204ca0567a2313714e92c5e8f0955c4f#diff-828e0013b8f3bc1bb22b4f57172b019d)]
+* Fix problem with cookie settings reverting [[commit](../commit/eb36a69c204ca0567a2313714e92c5e8f0955c4f#diff-5d05fc0341ec369913c28257f5e7d66e)]
+* Fix bad print quality using BusterPrintBug = 2 [[commit](../commit/eb36a69c204ca0567a2313714e92c5e8f0955c4f#diff-0b4e4440ca96567315a8975174814dab)]]
+  - Description updated in README and config.ini
+* Update debug console with print commands [[commit](../commit/eb36a69c204ca0567a2313714e92c5e8f0955c4f#diff-b3a14d341f1147be50536fdf9df048bf)]
 
 [PHP Scanner Server 1.7-18](https://www.mediafire.com/?o9daq6kkoyl6lix) [[commit](../commit/745357c6821074e0172a63bac73f81f98b080160), [commit](../commit/1dca8f8906df37edc687ee01f7227c52184344e2)]
 * Fix convert to text on edit page (how was this not a known issue???)
