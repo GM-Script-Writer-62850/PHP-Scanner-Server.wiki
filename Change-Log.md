@@ -12,6 +12,7 @@ There is also some useful info on the 1st post such as enabling simple scan acro
   - Not having tesseract installed no longer breaks everything
   - tesseract-ocr is essentially optional and not required
 * Add 19 languages for tesseract [[commit](../commit/b78dcfffa3fcda7a08691acb63c4e9a4470b81eb), [commit](../commit/c03df1a3a0a2e1bb45b3aafdaa38896cb0bea6fd)]
+* Correct file name for single page PDF download [[commit](../commit/fc716891eb96b95be9a8a47d65dfbbdbab50f8ba)] 
 
 [PHP Scanner Server 1.7-18](https://www.mediafire.com/?o9daq6kkoyl6lix) [[commit](../commit/745357c6821074e0172a63bac73f81f98b080160), [commit](../commit/1dca8f8906df37edc687ee01f7227c52184344e2)]
 * Fix convert to text on edit page (how was this not a known issue???)
