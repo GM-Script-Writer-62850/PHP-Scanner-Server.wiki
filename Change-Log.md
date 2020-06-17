@@ -14,7 +14,7 @@ There is also some useful info on the 1st post such as enabling simple scan acro
 * Add 19 languages for tesseract [[commit](../commit/b78dcfffa3fcda7a08691acb63c4e9a4470b81eb), [commit](../commit/c03df1a3a0a2e1bb45b3aafdaa38896cb0bea6fd)]
 * Correct file name for single page PDF download [[commit](../commit/fc716891eb96b95be9a8a47d65dfbbdbab50f8ba)] 
 * Use verbose output with convert commands for useful debug console data [[commit](../commit/eb36a69c204ca0567a2313714e92c5e8f0955c4f#diff-828e0013b8f3bc1bb22b4f57172b019d)]
-* Fix problem with cookie settings reverting [[commit](../commit/eb36a69c204ca0567a2313714e92c5e8f0955c4f#diff-5d05fc0341ec369913c28257f5e7d66e)]
+* Fix problem with cookie settings reverting [[commit](../commit/eb36a69c204ca0567a2313714e92c5e8f0955c4f#diff-5d05fc0341ec369913c28257f5e7d66e), [commit](../commit/40c63ac5fb141b795fd7772e8e1bb45d51cca899)]
 * Fix bad print quality using BusterPrintBug = 2 [[commit](../commit/eb36a69c204ca0567a2313714e92c5e8f0955c4f#diff-0b4e4440ca96567315a8975174814dab)]
   - Description updated in README and config.ini
 * Update debug console with print commands [[commit](../commit/eb36a69c204ca0567a2313714e92c5e8f0955c4f#diff-b3a14d341f1147be50536fdf9df048bf)]
