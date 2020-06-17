@@ -15,7 +15,7 @@ There is also some useful info on the 1st post such as enabling simple scan acro
 * Correct file name for single page PDF download [[commit](../commit/fc716891eb96b95be9a8a47d65dfbbdbab50f8ba)] 
 * Use verbose output with convert commands for useful debug console data [[commit](../commit/eb36a69c204ca0567a2313714e92c5e8f0955c4f#diff-828e0013b8f3bc1bb22b4f57172b019d)]
 * Fix problem with cookie settings reverting [[commit](../commit/eb36a69c204ca0567a2313714e92c5e8f0955c4f#diff-5d05fc0341ec369913c28257f5e7d66e)]
-* Fix bad print quality using BusterPrintBug = 2 [[commit](../commit/eb36a69c204ca0567a2313714e92c5e8f0955c4f#diff-0b4e4440ca96567315a8975174814dab)]]
+* Fix bad print quality using BusterPrintBug = 2 [[commit](../commit/eb36a69c204ca0567a2313714e92c5e8f0955c4f#diff-0b4e4440ca96567315a8975174814dab)]
   - Description updated in README and config.ini
 * Update debug console with print commands [[commit](../commit/eb36a69c204ca0567a2313714e92c5e8f0955c4f#diff-b3a14d341f1147be50536fdf9df048bf)]
 * Try to make the README file more useful since it is not 2013 anymore... [[commit](../commit/eb36a69c204ca0567a2313714e92c5e8f0955c4f#diff-c47c7c7383225ab55ff591cb59c41e6b)]
