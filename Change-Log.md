@@ -20,8 +20,8 @@ There is also some useful info on the 1st post such as enabling simple scan acro
 * Update debug console with print commands [[commit](../commit/eb36a69c204ca0567a2313714e92c5e8f0955c4f#diff-b3a14d341f1147be50536fdf9df048bf)]
 * Try to make the README file more useful since it is not 2013 anymore... [[commit](../commit/eb36a69c204ca0567a2313714e92c5e8f0955c4f#diff-c47c7c7383225ab55ff591cb59c41e6b)]
   - I should just scrap the install notes and redo them 
-* Fix embed imgur albums [[commit](../commit/40c63ac5fb141b795fd7772e8e1bb45d51cca899)]
-* Purge EOL browser support [commit pending]
+* Fix embed imgur albums [[commit](../commit/e4c7e0125fe69d51972f0e02b0f4d079db3e566d)]
+* **Purge EOL browser support** [commit pending]
   - No more IE 6-10 support at all, it is gone
   - CSS 3 columns are now enabled for the scans page
     - Screw IE 11 your tooltips are just gonna get cur off on the 1st 2 columns
