@@ -25,7 +25,7 @@ There is also some useful info on the 1st post such as enabling simple scan acro
 * **Purge EOL browser support** [[commit](../commit/c024066ee543a6512542b486120b0ac271139bc7), [commit](../commit/7dc11d8bd23b7f429c2f82ac149a8397facd0b32)]
   - No more IE 6-10 support at all, it is gone
   - CSS 3 columns are now enabled for the scans page
-    - Screw IE 11 your tooltips are just gonna get cur off on the 1st 2 columns
+    - Screw IE 11 your tooltips are just gonna get cut off on the 1st two columns
 
 
 [PHP Scanner Server 1.7-18](https://www.mediafire.com/?o9daq6kkoyl6lix) [[commit](../commit/745357c6821074e0172a63bac73f81f98b080160), [commit](../commit/1dca8f8906df37edc687ee01f7227c52184344e2)]
