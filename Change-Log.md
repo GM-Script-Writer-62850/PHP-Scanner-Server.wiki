@@ -31,6 +31,7 @@ There is also some useful info on the 1st post such as enabling simple scan acro
   - Printer options now actually do something [commit](../commit/19d282295dfc77f44bfce39c4cf2698a26b362af/#diff-0b4e4440ca96567315a8975174814dab)
 * Fix close button on notifications [commit](../commit/19d282295dfc77f44bfce39c4cf2698a26b362af/#diff-b3a14d341f1147be50536fdf9df048bf)
 * Fix Some PHP notices [commit](../commit/19d282295dfc77f44bfce39c4cf2698a26b362af/#diff-64d07a885d5795de608261b81fd30406)
+  - "Only variables should be passed by reference"
 
 [PHP Scanner Server 1.7-18](https://www.mediafire.com/?o9daq6kkoyl6lix) [[commit](../commit/745357c6821074e0172a63bac73f81f98b080160), [commit](../commit/1dca8f8906df37edc687ee01f7227c52184344e2)]
 * Fix convert to text on edit page (how was this not a known issue???)
