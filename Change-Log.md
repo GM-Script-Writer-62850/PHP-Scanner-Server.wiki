@@ -26,7 +26,11 @@ There is also some useful info on the 1st post such as enabling simple scan acro
   - No more IE 6-10 support at all, it is gone
   - CSS 3 columns are now enabled for the scans page
     - Screw IE 11 your tooltips are just gonna get cut off on the 1st two columns
-
+* Fix Printer options
+  - Do not offer Custom.WIDTHxHEIGHT as a page size, this is a CLI specific option that i could make work, but i have never seen any GUI do so so why bother [commit](../commit/19d282295dfc77f44bfce39c4cf2698a26b362af/#diff-828e0013b8f3bc1bb22b4f57172b019d)
+  - Printer options now actually do something
+* Fix close button on notifications
+* Fix Some PHP notices
 
 [PHP Scanner Server 1.7-18](https://www.mediafire.com/?o9daq6kkoyl6lix) [[commit](../commit/745357c6821074e0172a63bac73f81f98b080160), [commit](../commit/1dca8f8906df37edc687ee01f7227c52184344e2)]
 * Fix convert to text on edit page (how was this not a known issue???)
